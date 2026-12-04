@@ -1,0 +1,5194 @@
+{
+ "version": 1,
+ "generated": "2026-12-03",
+ "buses": {
+  "master": 0.9,
+  "sfx": 1,
+  "ui": 0.8,
+  "amb": 0.75,
+  "music": 0.6,
+  "voice": 1
+ },
+ "totals": {
+  "files": 187,
+  "bytes": {
+   "sfx": 1607737,
+   "ui": 319275,
+   "amb": 4234260,
+   "music": 8749696,
+   "voice": 1915908
+  },
+  "packs": {
+   "base": {
+    "files": 157,
+    "bytes": 9058627,
+    "music": 3776355,
+    "voice": 1915906
+   },
+   "i2": {
+    "files": 7,
+    "bytes": 1935826,
+    "music": 1236478,
+    "voice": 0
+   },
+   "i3": {
+    "files": 8,
+    "bytes": 1950034,
+    "music": 1223312,
+    "voice": 0
+   },
+   "i4": {
+    "files": 7,
+    "bytes": 1940476,
+    "music": 1262444,
+    "voice": 0
+   },
+   "i5": {
+    "files": 8,
+    "bytes": 1941911,
+    "music": 1251107,
+    "voice": 0
+   }
+  }
+ },
+ "cues": {
+  "ui.tap": {
+   "file": "ui/ui.tap.mp3",
+   "cat": "ui",
+   "vol": 0.5,
+   "pitch": [
+    0.97,
+    1.03
+   ],
+   "variants": [
+    [
+     0.05,
+     0.3493
+    ],
+    [
+     0.4993,
+     0.6207
+    ],
+    [
+     0.7707,
+     1.2507
+    ]
+   ],
+   "lead": 0.05,
+   "d3": false,
+   "voices": 3,
+   "cool": 30,
+   "pre": true,
+   "dur": 1.4
+  },
+  "ui.confirm": {
+   "file": "ui/ui.confirm.mp3",
+   "cat": "ui",
+   "vol": 0.417,
+   "pitch": [
+    0.99,
+    1.01
+   ],
+   "variants": [
+    [
+     0.05,
+     0.85
+    ]
+   ],
+   "lead": 0.05,
+   "d3": false,
+   "voices": 2,
+   "cool": 40,
+   "pre": true,
+   "dur": 1
+  },
+  "ui.back": {
+   "file": "ui/ui.back.mp3",
+   "cat": "ui",
+   "vol": 0.37,
+   "variants": [
+    [
+     0.05,
+     0.65
+    ]
+   ],
+   "lead": 0.05,
+   "d3": false,
+   "voices": 2,
+   "cool": 40,
+   "pre": true,
+   "dur": 0.8
+  },
+  "ui.toggle": {
+   "file": "ui/ui.toggle.mp3",
+   "cat": "ui",
+   "vol": 0.5,
+   "pitch": [
+    0.96,
+    1.04
+   ],
+   "variants": [
+    [
+     0.05,
+     0.2004
+    ],
+    [
+     0.3504,
+     0.6763
+    ]
+   ],
+   "lead": 0.05,
+   "d3": false,
+   "voices": 2,
+   "cool": 30,
+   "pre": true,
+   "dur": 0.83
+  },
+  "ui.open": {
+   "file": "ui/ui.open.mp3",
+   "cat": "ui",
+   "vol": 0.45,
+   "variants": [
+    [
+     0.05,
+     0.4248
+    ]
+   ],
+   "lead": 0.05,
+   "d3": false,
+   "voices": 1,
+   "cool": 80,
+   "dur": 0.57
+  },
+  "ui.close": {
+   "file": "ui/ui.close.mp3",
+   "cat": "ui",
+   "vol": 0.4,
+   "variants": [
+    [
+     0.05,
+     0.5543
+    ]
+   ],
+   "lead": 0.05,
+   "d3": false,
+   "voices": 1,
+   "cool": 80,
+   "dur": 0.7
+  },
+  "ui.error": {
+   "file": "ui/ui.error.mp3",
+   "cat": "ui",
+   "vol": 0.383,
+   "variants": [
+    [
+     0.05,
+     0.53
+    ]
+   ],
+   "lead": 0.05,
+   "d3": false,
+   "voices": 1,
+   "cool": 150,
+   "dur": 0.68
+  },
+  "ui.buy": {
+   "file": "ui/ui.buy.mp3",
+   "cat": "ui",
+   "vol": 0.396,
+   "variants": [
+    [
+     0.05,
+     1.2142
+    ]
+   ],
+   "lead": 0.05,
+   "d3": false,
+   "voices": 1,
+   "cool": 120,
+   "dur": 1.36
+  },
+  "ui.banner": {
+   "file": "ui/ui.banner.mp3",
+   "cat": "ui",
+   "vol": 0.4,
+   "variants": [
+    [
+     0.05,
+     0.5049
+    ]
+   ],
+   "lead": 0.05,
+   "d3": false,
+   "voices": 1,
+   "cool": 250,
+   "dur": 0.65
+  },
+  "ui.warn": {
+   "file": "ui/ui.warn.mp3",
+   "cat": "ui",
+   "vol": 0.319,
+   "variants": [
+    [
+     0.05,
+     0.85
+    ]
+   ],
+   "lead": 0.05,
+   "d3": false,
+   "voices": 1,
+   "cool": 300,
+   "dur": 1
+  },
+  "ui.good": {
+   "file": "ui/ui.good.mp3",
+   "cat": "ui",
+   "vol": 0.5,
+   "variants": [
+    [
+     0.05,
+     0.7302
+    ]
+   ],
+   "lead": 0.05,
+   "d3": false,
+   "voices": 1,
+   "cool": 250,
+   "dur": 0.88
+  },
+  "ui.type": {
+   "file": "ui/ui.type.mp3",
+   "cat": "ui",
+   "vol": 0.25,
+   "pitch": [
+    0.95,
+    1.08
+   ],
+   "variants": [
+    [
+     0.05,
+     0.4651
+    ],
+    [
+     0.6151,
+     0.894
+    ],
+    [
+     1.044,
+     1.2346
+    ],
+    [
+     1.3846,
+     1.9858
+    ]
+   ],
+   "lead": 0.05,
+   "d3": false,
+   "voices": 2,
+   "cool": 35,
+   "dur": 2.14
+  },
+  "ui.bank": {
+   "file": "ui/ui.bank.mp3",
+   "cat": "ui",
+   "vol": 0.5,
+   "variants": [
+    [
+     0.05,
+     1.33
+    ]
+   ],
+   "lead": 0.05,
+   "d3": false,
+   "voices": 1,
+   "cool": 400,
+   "dur": 1.48
+  },
+  "ui.levelup": {
+   "file": "ui/ui.levelup.mp3",
+   "cat": "ui",
+   "vol": 0.6,
+   "variants": [
+    [
+     0.05,
+     1.81
+    ]
+   ],
+   "lead": 0.05,
+   "d3": false,
+   "voices": 1,
+   "cool": 800,
+   "dur": 1.96
+  },
+  "ui.beep": {
+   "file": "ui/ui.beep.mp3",
+   "cat": "ui",
+   "vol": 0.249,
+   "pitch": [
+    0.98,
+    1.02
+   ],
+   "variants": [
+    [
+     0.05,
+     0.53
+    ]
+   ],
+   "lead": 0.05,
+   "d3": false,
+   "voices": 2,
+   "cool": 60,
+   "pre": true,
+   "dur": 0.68
+  },
+  "ui.map": {
+   "file": "ui/ui.map.mp3",
+   "cat": "ui",
+   "vol": 0.45,
+   "variants": [
+    [
+     0.05,
+     0.7809
+    ]
+   ],
+   "lead": 0.05,
+   "d3": false,
+   "voices": 1,
+   "cool": 200,
+   "dur": 0.93
+  },
+  "hit": {
+   "file": "ui/hit.mp3",
+   "cat": "ui",
+   "vol": 0.45,
+   "pitch": [
+    0.97,
+    1.05
+   ],
+   "variants": [
+    [
+     0.05,
+     0.53
+    ],
+    [
+     0.68,
+     0.9962
+    ]
+   ],
+   "lead": 0.05,
+   "d3": false,
+   "voices": 3,
+   "cool": 40,
+   "pre": true,
+   "dur": 1.15
+  },
+  "kill": {
+   "file": "ui/kill.mp3",
+   "cat": "ui",
+   "vol": 0.496,
+   "variants": [
+    [
+     0.05,
+     0.6151
+    ]
+   ],
+   "lead": 0.05,
+   "d3": false,
+   "voices": 2,
+   "cool": 60,
+   "pre": true,
+   "dur": 0.77
+  },
+  "eye.half": {
+   "file": "sfx/eye.half.mp3",
+   "cat": "sfx",
+   "vol": 0.283,
+   "variants": [
+    [
+     0.05,
+     0.85
+    ]
+   ],
+   "lead": 0.05,
+   "d3": false,
+   "voices": 1,
+   "cool": 1500,
+   "dur": 1
+  },
+  "eye.open": {
+   "file": "sfx/eye.open.mp3",
+   "cat": "sfx",
+   "vol": 0.529,
+   "variants": [
+    [
+     0.05,
+     0.8149
+    ]
+   ],
+   "lead": 0.05,
+   "d3": false,
+   "voices": 1,
+   "cool": 2000,
+   "dur": 0.96
+  },
+  "eye.close": {
+   "file": "sfx/eye.close.mp3",
+   "cat": "sfx",
+   "vol": 0.45,
+   "variants": [
+    [
+     0.05,
+     1.25
+    ]
+   ],
+   "lead": 0.05,
+   "d3": false,
+   "voices": 1,
+   "cool": 2000,
+   "dur": 1.4
+  },
+  "spotted": {
+   "file": "music/spotted.mp3",
+   "cat": "music",
+   "vol": 0.645,
+   "variants": [
+    [
+     0.05,
+     1.41
+    ]
+   ],
+   "lead": 0.05,
+   "d3": false,
+   "voices": 1,
+   "cool": 1500,
+   "duck": [
+    0.3,
+    1800
+   ],
+   "pre": true,
+   "dur": 1.56
+  },
+  "reflex.in": {
+   "file": "sfx/reflex.in.mp3",
+   "cat": "sfx",
+   "vol": 0.507,
+   "variants": [
+    [
+     0.05,
+     1.65
+    ]
+   ],
+   "lead": 0.05,
+   "d3": false,
+   "voices": 1,
+   "cool": 1000,
+   "dur": 1.8
+  },
+  "reflex.out": {
+   "file": "sfx/reflex.out.mp3",
+   "cat": "sfx",
+   "vol": 0.55,
+   "variants": [
+    [
+     0.05,
+     0.6307
+    ]
+   ],
+   "lead": 0.05,
+   "d3": false,
+   "voices": 1,
+   "cool": 1000,
+   "dur": 0.78
+  },
+  "guard.shout": {
+   "file": "sfx/guard.shout.mp3",
+   "cat": "sfx",
+   "vol": 0.513,
+   "pitch": [
+    0.94,
+    1.06
+   ],
+   "variants": [
+    [
+     0.05,
+     1.05
+    ],
+    [
+     1.2,
+     2.2
+    ],
+    [
+     2.35,
+     3.35
+    ]
+   ],
+   "lead": 0.05,
+   "d3": true,
+   "ref": 6,
+   "max": 70,
+   "voices": 2,
+   "cool": 400,
+   "dur": 3.5
+  },
+  "guardAlert": {
+   "alias": "eye.open"
+  },
+  "bodyFound": {
+   "file": "music/bodyFound.mp3",
+   "cat": "music",
+   "vol": 0.366,
+   "variants": [
+    [
+     0.05,
+     1.81
+    ]
+   ],
+   "lead": 0.05,
+   "d3": false,
+   "voices": 1,
+   "cool": 3000,
+   "duck": [
+    0.4,
+    2000
+   ],
+   "dur": 1.96
+  },
+  "alarm": {
+   "file": "sfx/alarm.mp3",
+   "cat": "sfx",
+   "vol": 0.732,
+   "variants": [
+    [
+     0.05,
+     2.45
+    ]
+   ],
+   "lead": 0.05,
+   "d3": true,
+   "ref": 20,
+   "max": 220,
+   "voices": 1,
+   "cool": 2000,
+   "duck": [
+    0.45,
+    2500
+   ],
+   "dur": 2.6
+  },
+  "alarm.siren": {
+   "file": "amb/alarm.siren.mp3",
+   "cat": "amb",
+   "vol": 0.32,
+   "loop": true,
+   "loopStart": 0.1,
+   "loopEnd": 7.14,
+   "d3": false,
+   "voices": 1,
+   "dur": 7.24
+  },
+  "stinger.alert": {
+   "file": "music/stinger.alert.mp3",
+   "cat": "music",
+   "vol": 0.473,
+   "variants": [
+    [
+     0.05,
+     2.45
+    ]
+   ],
+   "lead": 0.05,
+   "d3": false,
+   "voices": 1,
+   "cool": 4000,
+   "dur": 2.6
+  },
+  "alarmRunner": {
+   "file": "ui/alarmRunner.mp3",
+   "cat": "ui",
+   "vol": 0.5,
+   "variants": [
+    [
+     0.05,
+     0.85
+    ]
+   ],
+   "lead": 0.05,
+   "d3": false,
+   "voices": 1,
+   "cool": 1500,
+   "dur": 1
+  },
+  "alarmStopped": {
+   "alias": "ui.good"
+  },
+  "backupCancelled": {
+   "alias": "ui.good"
+  },
+  "huntOver": {
+   "alias": "eye.close"
+  },
+  "alarmCut": {
+   "file": "sfx/alarmCut.mp3",
+   "cat": "sfx",
+   "vol": 0.466,
+   "variants": [
+    [
+     0.05,
+     1.25
+    ]
+   ],
+   "lead": 0.05,
+   "d3": false,
+   "voices": 1,
+   "cool": 1000,
+   "dur": 1.4
+  },
+  "radio.chatter": {
+   "file": "sfx/radio.chatter.mp3",
+   "cat": "sfx",
+   "vol": 0.55,
+   "variants": [
+    [
+     0.05,
+     2.585
+    ]
+   ],
+   "lead": 0.05,
+   "d3": true,
+   "ref": 4,
+   "max": 45,
+   "voices": 1,
+   "cool": 1200,
+   "dur": 2.73
+  },
+  "backupCall": {
+   "alias": "radio.chatter"
+  },
+  "backupInbound": {
+   "file": "sfx/backupInbound.mp3",
+   "cat": "sfx",
+   "vol": 0.451,
+   "variants": [
+    [
+     0.05,
+     2.4894
+    ]
+   ],
+   "lead": 0.05,
+   "d3": false,
+   "voices": 1,
+   "cool": 3000,
+   "dur": 2.64
+  },
+  "lampOut": {
+   "file": "sfx/lampOut.mp3",
+   "cat": "sfx",
+   "vol": 0.6,
+   "pitch": [
+    0.92,
+    1.08
+   ],
+   "variants": [
+    [
+     0.05,
+     1.13
+    ]
+   ],
+   "lead": 0.05,
+   "d3": true,
+   "ref": 4,
+   "max": 60,
+   "voices": 2,
+   "cool": 80,
+   "hear": 18,
+   "dur": 1.28
+  },
+  "lightsOut": {
+   "file": "sfx/lightsOut.mp3",
+   "cat": "sfx",
+   "vol": 0.692,
+   "variants": [
+    [
+     0.05,
+     2.5349
+    ]
+   ],
+   "lead": 0.05,
+   "d3": true,
+   "ref": 8,
+   "max": 120,
+   "voices": 1,
+   "cool": 1500,
+   "dur": 2.68
+  },
+  "objectiveComplete": {
+   "file": "music/objectiveComplete.mp3",
+   "cat": "music",
+   "vol": 0.389,
+   "variants": [
+    [
+     0.05,
+     2.25
+    ]
+   ],
+   "lead": 0.05,
+   "d3": false,
+   "voices": 1,
+   "cool": 1500,
+   "duck": [
+    0.35,
+    2200
+   ],
+   "dur": 2.4
+  },
+  "radio.open": {
+   "file": "ui/radio.open.mp3",
+   "cat": "ui",
+   "vol": 0.43,
+   "variants": [
+    [
+     0.05,
+     0.7032
+    ]
+   ],
+   "lead": 0.05,
+   "d3": false,
+   "voices": 1,
+   "cool": 120,
+   "pre": true,
+   "dur": 0.85
+  },
+  "radio.close": {
+   "file": "ui/radio.close.mp3",
+   "cat": "ui",
+   "vol": 0.4,
+   "variants": [
+    [
+     0.05,
+     0.65
+    ]
+   ],
+   "lead": 0.05,
+   "d3": false,
+   "voices": 1,
+   "cool": 120,
+   "dur": 0.8
+  },
+  "tape.start": {
+   "file": "ui/tape.start.mp3",
+   "cat": "ui",
+   "vol": 0.55,
+   "variants": [
+    [
+     0.05,
+     1.0604
+    ]
+   ],
+   "lead": 0.05,
+   "d3": false,
+   "voices": 1,
+   "cool": 500,
+   "dur": 1.21
+  },
+  "tape.hiss": {
+   "file": "amb/tape.hiss.mp3",
+   "cat": "amb",
+   "vol": 0.22,
+   "loop": true,
+   "loopStart": 0.1,
+   "loopEnd": 5.38,
+   "d3": false,
+   "voices": 1,
+   "dur": 5.48
+  },
+  "tape.stop": {
+   "file": "ui/tape.stop.mp3",
+   "cat": "ui",
+   "vol": 0.55,
+   "variants": [
+    [
+     0.05,
+     0.488
+    ]
+   ],
+   "lead": 0.05,
+   "d3": false,
+   "voices": 1,
+   "cool": 500,
+   "dur": 0.64
+  },
+  "kestrel.boot": {
+   "file": "sfx/kestrel.boot.mp3",
+   "cat": "sfx",
+   "vol": 0.513,
+   "variants": [
+    [
+     0.05,
+     3.25
+    ]
+   ],
+   "lead": 0.05,
+   "d3": false,
+   "voices": 1,
+   "cool": 2000,
+   "dur": 3.4
+  },
+  "kestrel.chirp": {
+   "file": "ui/kestrel.chirp.mp3",
+   "cat": "ui",
+   "vol": 0.337,
+   "pitch": [
+    0.97,
+    1.03
+   ],
+   "variants": [
+    [
+     0.05,
+     0.7302
+    ],
+    [
+     0.8802,
+     1.5605
+    ]
+   ],
+   "lead": 0.05,
+   "d3": false,
+   "voices": 1,
+   "cool": 200,
+   "dur": 1.71
+  },
+  "shot.pistol": {
+   "file": "sfx/shot.pistol.mp3",
+   "cat": "sfx",
+   "vol": 0.468,
+   "pitch": [
+    0.95,
+    1.05
+   ],
+   "variants": [
+    [
+     0.05,
+     0.4263
+    ],
+    [
+     0.5763,
+     0.9944
+    ],
+    [
+     1.1444,
+     1.4979
+    ]
+   ],
+   "lead": 0.05,
+   "d3": true,
+   "ref": 6,
+   "max": 140,
+   "voices": 4,
+   "cool": 30,
+   "hear": 28,
+   "pre": true,
+   "dur": 1.65
+  },
+  "shot.rifle": {
+   "file": "sfx/shot.rifle.mp3",
+   "cat": "sfx",
+   "vol": 0.566,
+   "pitch": [
+    0.95,
+    1.05
+   ],
+   "variants": [
+    [
+     0.05,
+     0.4455
+    ],
+    [
+     0.5955,
+     0.9738
+    ],
+    [
+     1.1238,
+     1.4983
+    ]
+   ],
+   "lead": 0.05,
+   "d3": true,
+   "ref": 6,
+   "max": 160,
+   "voices": 5,
+   "cool": 25,
+   "hear": 38,
+   "pre": true,
+   "dur": 1.65
+  },
+  "shot.smg": {
+   "file": "sfx/shot.smg.mp3",
+   "cat": "sfx",
+   "vol": 0.417,
+   "pitch": [
+    0.95,
+    1.06
+   ],
+   "variants": [
+    [
+     0.05,
+     0.3824
+    ],
+    [
+     0.5324,
+     0.8218
+    ],
+    [
+     0.9718,
+     1.2978
+    ]
+   ],
+   "lead": 0.05,
+   "d3": true,
+   "ref": 6,
+   "max": 140,
+   "voices": 6,
+   "cool": 20,
+   "hear": 32,
+   "pre": true,
+   "dur": 1.45
+  },
+  "shot.shotgun": {
+   "file": "sfx/shot.shotgun.mp3",
+   "cat": "sfx",
+   "vol": 0.699,
+   "pitch": [
+    0.95,
+    1.04
+   ],
+   "variants": [
+    [
+     0.05,
+     0.5046
+    ],
+    [
+     0.6546,
+     1.2799
+    ]
+   ],
+   "lead": 0.05,
+   "d3": true,
+   "ref": 6,
+   "max": 170,
+   "voices": 2,
+   "cool": 60,
+   "hear": 45,
+   "dur": 1.43
+  },
+  "shot.marksman": {
+   "file": "sfx/shot.marksman.mp3",
+   "cat": "sfx",
+   "vol": 0.595,
+   "pitch": [
+    0.96,
+    1.03
+   ],
+   "variants": [
+    [
+     0.05,
+     0.9454
+    ],
+    [
+     1.0954,
+     2.0386
+    ]
+   ],
+   "lead": 0.05,
+   "d3": true,
+   "ref": 8,
+   "max": 220,
+   "voices": 2,
+   "cool": 80,
+   "hear": 48,
+   "dur": 2.19
+  },
+  "shot.silenced": {
+   "file": "sfx/shot.silenced.mp3",
+   "cat": "sfx",
+   "vol": 0.6,
+   "pitch": [
+    0.94,
+    1.06
+   ],
+   "variants": [
+    [
+     0.05,
+     0.3772
+    ],
+    [
+     0.5272,
+     0.8682
+    ],
+    [
+     1.0182,
+     1.3911
+    ]
+   ],
+   "lead": 0.05,
+   "d3": true,
+   "ref": 3,
+   "max": 30,
+   "voices": 4,
+   "cool": 25,
+   "hear": 7,
+   "pre": true,
+   "dur": 1.54
+  },
+  "shot.launcher": {
+   "alias": "missile.launch"
+  },
+  "guard.shot": {
+   "file": "sfx/guard.shot.mp3",
+   "cat": "sfx",
+   "vol": 0.537,
+   "pitch": [
+    0.93,
+    1.07
+   ],
+   "variants": [
+    [
+     0.05,
+     0.2962
+    ],
+    [
+     0.4462,
+     0.9668
+    ],
+    [
+     1.1168,
+     1.595
+    ]
+   ],
+   "lead": 0.05,
+   "d3": true,
+   "ref": 8,
+   "max": 160,
+   "voices": 5,
+   "cool": 25,
+   "pre": true,
+   "dur": 1.75
+  },
+  "doorGunner": {
+   "file": "sfx/doorGunner.mp3",
+   "cat": "sfx",
+   "vol": 0.327,
+   "pitch": [
+    0.96,
+    1.04
+   ],
+   "variants": [
+    [
+     0.05,
+     0.7144
+    ],
+    [
+     0.8644,
+     1.3583
+    ]
+   ],
+   "lead": 0.05,
+   "d3": true,
+   "ref": 10,
+   "max": 200,
+   "voices": 2,
+   "cool": 120,
+   "dur": 1.51
+  },
+  "reload": {
+   "file": "sfx/reload.mp3",
+   "cat": "sfx",
+   "vol": 0.55,
+   "variants": [
+    [
+     0.05,
+     1.0959
+    ]
+   ],
+   "lead": 0.05,
+   "d3": false,
+   "voices": 1,
+   "cool": 300,
+   "dur": 1.25
+  },
+  "dryfire": {
+   "file": "sfx/dryfire.mp3",
+   "cat": "sfx",
+   "vol": 0.5,
+   "variants": [
+    [
+     0.05,
+     0.53
+    ],
+    [
+     0.68,
+     0.9247
+    ]
+   ],
+   "lead": 0.05,
+   "d3": false,
+   "voices": 1,
+   "cool": 150,
+   "dur": 1.07
+  },
+  "bullet.whiz": {
+   "file": "sfx/bullet.whiz.mp3",
+   "cat": "sfx",
+   "vol": 0.55,
+   "pitch": [
+    0.9,
+    1.1
+   ],
+   "variants": [
+    [
+     0.05,
+     0.6219
+    ],
+    [
+     0.7719,
+     1.3518
+    ],
+    [
+     1.5018,
+     2.182
+    ]
+   ],
+   "lead": 0.05,
+   "d3": false,
+   "voices": 2,
+   "cool": 90,
+   "dur": 2.33
+  },
+  "bullet.impact": {
+   "file": "sfx/bullet.impact.mp3",
+   "cat": "sfx",
+   "vol": 0.5,
+   "pitch": [
+    0.92,
+    1.08
+   ],
+   "variants": [
+    [
+     0.05,
+     0.7302
+    ],
+    [
+     0.8802,
+     1.5605
+    ],
+    [
+     1.7105,
+     2.3907
+    ]
+   ],
+   "lead": 0.05,
+   "d3": true,
+   "ref": 4,
+   "max": 60,
+   "voices": 4,
+   "cool": 30,
+   "dur": 2.54
+  },
+  "player.hurt": {
+   "file": "sfx/player.hurt.mp3",
+   "cat": "sfx",
+   "vol": 0.631,
+   "pitch": [
+    0.95,
+    1.05
+   ],
+   "variants": [
+    [
+     0.05,
+     0.4976
+    ],
+    [
+     0.6476,
+     1.1402
+    ]
+   ],
+   "lead": 0.05,
+   "d3": false,
+   "voices": 2,
+   "cool": 120,
+   "pre": true,
+   "dur": 1.29
+  },
+  "grenade.throw": {
+   "file": "sfx/grenade.throw.mp3",
+   "cat": "sfx",
+   "vol": 0.55,
+   "variants": [
+    [
+     0.05,
+     0.32
+    ]
+   ],
+   "lead": 0.05,
+   "d3": false,
+   "voices": 1,
+   "cool": 300,
+   "dur": 0.47
+  },
+  "hammer.swing": {
+   "file": "sfx/hammer.swing.mp3",
+   "cat": "sfx",
+   "vol": 0.441,
+   "pitch": [
+    0.93,
+    1.07
+   ],
+   "variants": [
+    [
+     0.05,
+     0.4746
+    ],
+    [
+     0.6246,
+     0.9445
+    ]
+   ],
+   "lead": 0.05,
+   "d3": false,
+   "voices": 2,
+   "cool": 80,
+   "dur": 1.09
+  },
+  "hammer.metal": {
+   "file": "sfx/hammer.metal.mp3",
+   "cat": "sfx",
+   "vol": 0.75,
+   "pitch": [
+    0.94,
+    1.06
+   ],
+   "variants": [
+    [
+     0.05,
+     1.05
+    ],
+    [
+     1.2,
+     2.2
+    ],
+    [
+     2.35,
+     3.35
+    ]
+   ],
+   "lead": 0.05,
+   "d3": true,
+   "ref": 4,
+   "max": 70,
+   "voices": 2,
+   "cool": 60,
+   "hear": 14,
+   "dur": 3.5
+  },
+  "hammer.wood": {
+   "file": "sfx/hammer.wood.mp3",
+   "cat": "sfx",
+   "vol": 0.741,
+   "pitch": [
+    0.94,
+    1.06
+   ],
+   "variants": [
+    [
+     0.05,
+     1.05
+    ],
+    [
+     1.2,
+     2.2
+    ],
+    [
+     2.35,
+     3.1604
+    ]
+   ],
+   "lead": 0.05,
+   "d3": true,
+   "ref": 4,
+   "max": 70,
+   "voices": 2,
+   "cool": 60,
+   "hear": 14,
+   "dur": 3.31
+  },
+  "hammer.concrete": {
+   "file": "sfx/hammer.concrete.mp3",
+   "cat": "sfx",
+   "vol": 0.684,
+   "pitch": [
+    0.94,
+    1.06
+   ],
+   "variants": [
+    [
+     0.05,
+     0.6288
+    ],
+    [
+     0.7788,
+     1.7788
+    ],
+    [
+     1.9288,
+     2.5002
+    ]
+   ],
+   "lead": 0.05,
+   "d3": true,
+   "ref": 4,
+   "max": 70,
+   "voices": 2,
+   "cool": 60,
+   "hear": 14,
+   "dur": 2.65
+  },
+  "hammer.body": {
+   "file": "sfx/hammer.body.mp3",
+   "cat": "sfx",
+   "vol": 0.569,
+   "pitch": [
+    0.94,
+    1.06
+   ],
+   "variants": [
+    [
+     0.05,
+     0.7302
+    ],
+    [
+     0.8802,
+     1.5605
+    ]
+   ],
+   "lead": 0.05,
+   "d3": true,
+   "ref": 4,
+   "max": 50,
+   "voices": 2,
+   "cool": 60,
+   "hear": 14,
+   "dur": 1.71
+  },
+  "takedown": {
+   "alias": "hammer.body"
+  },
+  "body.fall": {
+   "file": "sfx/body.fall.mp3",
+   "cat": "sfx",
+   "vol": 0.6,
+   "pitch": [
+    0.94,
+    1.06
+   ],
+   "variants": [
+    [
+     0.05,
+     0.8244
+    ],
+    [
+     0.9744,
+     1.7232
+    ]
+   ],
+   "lead": 0.05,
+   "d3": true,
+   "ref": 4,
+   "max": 45,
+   "voices": 2,
+   "cool": 80,
+   "dur": 1.87
+  },
+  "pop": {
+   "file": "sfx/pop.mp3",
+   "cat": "sfx",
+   "vol": 0.55,
+   "pitch": [
+    0.92,
+    1.1
+   ],
+   "variants": [
+    [
+     0.05,
+     0.7302
+    ],
+    [
+     0.8802,
+     1.3157
+    ]
+   ],
+   "lead": 0.05,
+   "d3": true,
+   "ref": 5,
+   "max": 90,
+   "voices": 3,
+   "cool": 40,
+   "dur": 1.47
+  },
+  "debris.concrete": {
+   "file": "sfx/debris.concrete.mp3",
+   "cat": "sfx",
+   "vol": 0.8,
+   "pitch": [
+    0.92,
+    1.06
+   ],
+   "variants": [
+    [
+     0.05,
+     1.7205
+    ],
+    [
+     1.8705,
+     4.2705
+    ]
+   ],
+   "lead": 0.05,
+   "d3": true,
+   "ref": 10,
+   "max": 220,
+   "voices": 3,
+   "cool": 70,
+   "hear": 18,
+   "dur": 4.42
+  },
+  "debris.pave": {
+   "file": "sfx/debris.pave.mp3",
+   "cat": "sfx",
+   "vol": 0.6,
+   "pitch": [
+    0.92,
+    1.06
+   ],
+   "variants": [
+    [
+     0.05,
+     0.8145
+    ],
+    [
+     0.9645,
+     2.0009
+    ]
+   ],
+   "lead": 0.05,
+   "d3": true,
+   "ref": 8,
+   "max": 160,
+   "voices": 2,
+   "cool": 70,
+   "dur": 2.15
+  },
+  "debris.metal": {
+   "file": "sfx/debris.metal.mp3",
+   "cat": "sfx",
+   "vol": 0.75,
+   "pitch": [
+    0.93,
+    1.06
+   ],
+   "variants": [
+    [
+     0.05,
+     1.7097
+    ]
+   ],
+   "lead": 0.05,
+   "d3": true,
+   "ref": 8,
+   "max": 160,
+   "voices": 2,
+   "cool": 80,
+   "hear": 18,
+   "dur": 1.86
+  },
+  "debris.glass": {
+   "file": "sfx/debris.glass.mp3",
+   "cat": "sfx",
+   "vol": 0.593,
+   "pitch": [
+    0.93,
+    1.07
+   ],
+   "variants": [
+    [
+     0.05,
+     1.41
+    ]
+   ],
+   "lead": 0.05,
+   "d3": true,
+   "ref": 5,
+   "max": 80,
+   "voices": 2,
+   "cool": 80,
+   "hear": 18,
+   "dur": 1.56
+  },
+  "collapse": {
+   "file": "sfx/collapse.mp3",
+   "cat": "sfx",
+   "vol": 1,
+   "variants": [
+    [
+     0.05,
+     4.05
+    ]
+   ],
+   "lead": 0.05,
+   "d3": true,
+   "ref": 20,
+   "max": 400,
+   "voices": 1,
+   "cool": 1200,
+   "dur": 4.2
+  },
+  "prop.crunch": {
+   "file": "sfx/prop.crunch.mp3",
+   "cat": "sfx",
+   "vol": 0.7,
+   "pitch": [
+    0.92,
+    1.08
+   ],
+   "variants": [
+    [
+     0.05,
+     0.9654
+    ],
+    [
+     1.1154,
+     2.3154
+    ],
+    [
+     2.4654,
+     3.4283
+    ]
+   ],
+   "lead": 0.05,
+   "d3": true,
+   "ref": 5,
+   "max": 160,
+   "voices": 3,
+   "cool": 50,
+   "hear": 18,
+   "dur": 3.58
+  },
+  "prop.wood": {
+   "file": "sfx/prop.wood.mp3",
+   "cat": "sfx",
+   "vol": 0.56,
+   "pitch": [
+    0.92,
+    1.08
+   ],
+   "variants": [
+    [
+     0.05,
+     1.25
+    ],
+    [
+     1.4,
+     2.4178
+    ],
+    [
+     2.5678,
+     3.7678
+    ]
+   ],
+   "lead": 0.05,
+   "d3": true,
+   "ref": 5,
+   "max": 130,
+   "voices": 3,
+   "cool": 50,
+   "hear": 18,
+   "dur": 3.92
+  },
+  "explosion": {
+   "file": "sfx/explosion.mp3",
+   "cat": "sfx",
+   "vol": 0.46,
+   "pitch": [
+    0.92,
+    1.06
+   ],
+   "variants": [
+    [
+     0.05,
+     2.45
+    ],
+    [
+     2.6,
+     5
+    ]
+   ],
+   "lead": 0.05,
+   "d3": true,
+   "ref": 15,
+   "max": 340,
+   "voices": 4,
+   "cool": 50,
+   "hear": 60,
+   "duck": [
+    0.7,
+    800
+   ],
+   "dur": 5.15
+  },
+  "explosion.big": {
+   "file": "sfx/explosion.big.mp3",
+   "cat": "sfx",
+   "vol": 0.398,
+   "variants": [
+    [
+     0.05,
+     3.61
+    ]
+   ],
+   "lead": 0.05,
+   "d3": true,
+   "ref": 25,
+   "max": 500,
+   "voices": 2,
+   "cool": 200,
+   "hear": 60,
+   "duck": [
+    0.55,
+    1500
+   ],
+   "dur": 3.76
+  },
+  "missile.launch": {
+   "file": "sfx/missile.launch.mp3",
+   "cat": "sfx",
+   "vol": 0.7,
+   "pitch": [
+    0.94,
+    1.08
+   ],
+   "variants": [
+    [
+     0.05,
+     1.53
+    ],
+    [
+     1.68,
+     3.16
+    ]
+   ],
+   "lead": 0.05,
+   "d3": true,
+   "ref": 8,
+   "max": 220,
+   "voices": 4,
+   "cool": 60,
+   "hear": 60,
+   "dur": 3.31
+  },
+  "whoosh": {
+   "file": "sfx/whoosh.mp3",
+   "cat": "sfx",
+   "vol": 0.337,
+   "variants": [
+    [
+     0.05,
+     0.7542
+    ]
+   ],
+   "lead": 0.05,
+   "d3": false,
+   "voices": 1,
+   "cool": 400,
+   "dur": 0.9
+  },
+  "whistle.incoming": {
+   "file": "sfx/whistle.incoming.mp3",
+   "cat": "sfx",
+   "vol": 0.473,
+   "variants": [
+    [
+     0.05,
+     2.9344
+    ]
+   ],
+   "lead": 0.05,
+   "d3": false,
+   "voices": 2,
+   "cool": 300,
+   "dur": 3.08
+  },
+  "titan.step": {
+   "file": "sfx/titan.step.mp3",
+   "cat": "sfx",
+   "vol": 0.715,
+   "pitch": [
+    0.92,
+    1.05
+   ],
+   "variants": [
+    [
+     0.05,
+     1.65
+    ],
+    [
+     1.8,
+     3.4
+    ],
+    [
+     3.55,
+     4.456
+    ]
+   ],
+   "lead": 0.05,
+   "d3": true,
+   "ref": 12,
+   "max": 220,
+   "voices": 3,
+   "cool": 60,
+   "hear": 45,
+   "pre": true,
+   "dur": 4.61
+  },
+  "titan.servo": {
+   "file": "sfx/titan.servo.mp3",
+   "cat": "sfx",
+   "vol": 0.5,
+   "pitch": [
+    0.92,
+    1.08
+   ],
+   "variants": [
+    [
+     0.05,
+     1.05
+    ],
+    [
+     1.2,
+     2.2
+    ],
+    [
+     2.35,
+     3.35
+    ]
+   ],
+   "lead": 0.05,
+   "d3": true,
+   "ref": 8,
+   "max": 120,
+   "voices": 2,
+   "cool": 120,
+   "dur": 3.5
+  },
+  "titan.strain": {
+   "file": "sfx/titan.strain.mp3",
+   "cat": "sfx",
+   "vol": 0.499,
+   "pitch": [
+    0.94,
+    1.06
+   ],
+   "variants": [
+    [
+     0.05,
+     1.65
+    ]
+   ],
+   "lead": 0.05,
+   "d3": true,
+   "ref": 10,
+   "max": 160,
+   "voices": 1,
+   "cool": 400,
+   "dur": 1.8
+  },
+  "titan.cannon": {
+   "file": "sfx/titan.cannon.mp3",
+   "cat": "sfx",
+   "vol": 0.38,
+   "pitch": [
+    0.95,
+    1.05
+   ],
+   "variants": [
+    [
+     0.05,
+     0.5811
+    ],
+    [
+     0.7311,
+     1.3279
+    ]
+   ],
+   "lead": 0.05,
+   "d3": true,
+   "ref": 12,
+   "max": 320,
+   "voices": 3,
+   "cool": 60,
+   "hear": 70,
+   "dur": 1.48
+  },
+  "titan.minigun": {
+   "file": "sfx/titan.minigun.mp3",
+   "cat": "sfx",
+   "vol": 0.294,
+   "pitch": [
+    0.94,
+    1.08
+   ],
+   "variants": [
+    [
+     0.05,
+     0.4171
+    ],
+    [
+     0.5671,
+     0.912
+    ],
+    [
+     1.062,
+     1.2861
+    ]
+   ],
+   "lead": 0.05,
+   "d3": true,
+   "ref": 12,
+   "max": 260,
+   "voices": 4,
+   "cool": 35,
+   "hear": 70,
+   "dur": 1.44
+  },
+  "titan.howitzer": {
+   "file": "sfx/titan.howitzer.mp3",
+   "cat": "sfx",
+   "vol": 0.447,
+   "pitch": [
+    0.96,
+    1.04
+   ],
+   "variants": [
+    [
+     0.05,
+     2.81
+    ]
+   ],
+   "lead": 0.05,
+   "d3": true,
+   "ref": 15,
+   "max": 420,
+   "voices": 2,
+   "cool": 150,
+   "hear": 70,
+   "duck": [
+    0.6,
+    1000
+   ],
+   "dur": 2.96
+  },
+  "titan.charge": {
+   "file": "sfx/titan.charge.mp3",
+   "cat": "sfx",
+   "vol": 0.733,
+   "variants": [
+    [
+     0.05,
+     1.65
+    ]
+   ],
+   "lead": 0.05,
+   "d3": true,
+   "ref": 10,
+   "max": 200,
+   "voices": 1,
+   "cool": 300,
+   "dur": 1.8
+  },
+  "titan.engine": {
+   "file": "amb/titan.engine.mp3",
+   "cat": "amb",
+   "vol": 0.45,
+   "loop": true,
+   "loopStart": 0.1,
+   "loopEnd": 5.38,
+   "d3": false,
+   "voices": 1,
+   "dur": 5.48
+  },
+  "titan.land": {
+   "file": "sfx/titan.land.mp3",
+   "cat": "sfx",
+   "vol": 0.933,
+   "variants": [
+    [
+     0.05,
+     2.206
+    ]
+   ],
+   "lead": 0.05,
+   "d3": true,
+   "ref": 30,
+   "max": 650,
+   "voices": 1,
+   "cool": 1000,
+   "duck": [
+    0.4,
+    2500
+   ],
+   "dur": 2.36
+  },
+  "titan.shield": {
+   "file": "sfx/titan.shield.mp3",
+   "cat": "sfx",
+   "vol": 0.65,
+   "variants": [
+    [
+     0.05,
+     1.33
+    ]
+   ],
+   "lead": 0.05,
+   "d3": false,
+   "voices": 1,
+   "cool": 500,
+   "dur": 1.48
+  },
+  "titan.hatch": {
+   "file": "sfx/titan.hatch.mp3",
+   "cat": "sfx",
+   "vol": 0.6,
+   "variants": [
+    [
+     0.05,
+     1.5571
+    ]
+   ],
+   "lead": 0.05,
+   "d3": true,
+   "ref": 6,
+   "max": 60,
+   "voices": 1,
+   "cool": 600,
+   "dur": 1.71
+  },
+  "titan.warning": {
+   "file": "ui/titan.warning.mp3",
+   "cat": "ui",
+   "vol": 0.379,
+   "variants": [
+    [
+     0.05,
+     1.25
+    ]
+   ],
+   "lead": 0.05,
+   "d3": false,
+   "voices": 1,
+   "cool": 2500,
+   "dur": 1.4
+  },
+  "titan.down": {
+   "file": "sfx/titan.down.mp3",
+   "cat": "sfx",
+   "vol": 0.599,
+   "variants": [
+    [
+     0.05,
+     3.25
+    ]
+   ],
+   "lead": 0.05,
+   "d3": true,
+   "ref": 15,
+   "max": 320,
+   "voices": 1,
+   "cool": 2000,
+   "dur": 3.4
+  },
+  "dropship.engine": {
+   "file": "amb/dropship.engine.mp3",
+   "cat": "amb",
+   "vol": 0.6,
+   "loop": true,
+   "loopStart": 0.1,
+   "loopEnd": 5.38,
+   "d3": true,
+   "ref": 12,
+   "max": 260,
+   "voices": 2,
+   "dur": 5.48
+  },
+  "dropship.ramp": {
+   "file": "sfx/dropship.ramp.mp3",
+   "cat": "sfx",
+   "vol": 0.65,
+   "variants": [
+    [
+     0.05,
+     2.61
+    ]
+   ],
+   "lead": 0.05,
+   "d3": true,
+   "ref": 8,
+   "max": 90,
+   "voices": 1,
+   "cool": 1000,
+   "dur": 2.76
+  },
+  "dropship.land": {
+   "file": "sfx/dropship.land.mp3",
+   "cat": "sfx",
+   "vol": 0.596,
+   "variants": [
+    [
+     0.05,
+     2.2197
+    ]
+   ],
+   "lead": 0.05,
+   "d3": true,
+   "ref": 12,
+   "max": 200,
+   "voices": 1,
+   "cool": 1000,
+   "dur": 2.37
+  },
+  "dropship.lift": {
+   "file": "sfx/dropship.lift.mp3",
+   "cat": "sfx",
+   "vol": 0.738,
+   "variants": [
+    [
+     0.05,
+     3.8541
+    ]
+   ],
+   "lead": 0.05,
+   "d3": true,
+   "ref": 14,
+   "max": 320,
+   "voices": 1,
+   "cool": 1500,
+   "dur": 4
+  },
+  "dropshipDown": {
+   "alias": "dropship.land"
+  },
+  "dropshipLeaving": {
+   "alias": "dropship.lift"
+  },
+  "boarded": {
+   "alias": "dropship.lift"
+  },
+  "dropshipCalled": {
+   "alias": "ui.good"
+  },
+  "step.grass": {
+   "file": "sfx/step.grass.mp3",
+   "cat": "sfx",
+   "vol": 0.4,
+   "pitch": [
+    0.93,
+    1.07
+   ],
+   "variants": [
+    [
+     0.05,
+     0.5798
+    ],
+    [
+     0.7298,
+     1.6238
+    ],
+    [
+     1.7738,
+     2.6927
+    ]
+   ],
+   "lead": 0.05,
+   "d3": false,
+   "voices": 2,
+   "cool": 60,
+   "pre": true,
+   "dur": 2.84
+  },
+  "step.dirt": {
+   "file": "sfx/step.dirt.mp3",
+   "cat": "sfx",
+   "vol": 0.4,
+   "pitch": [
+    0.93,
+    1.07
+   ],
+   "variants": [
+    [
+     0.05,
+     0.4591
+    ],
+    [
+     0.6091,
+     1.069
+    ],
+    [
+     1.219,
+     1.6641
+    ],
+    [
+     1.8141,
+     2.6681
+    ]
+   ],
+   "lead": 0.05,
+   "d3": false,
+   "voices": 2,
+   "cool": 60,
+   "pre": true,
+   "dur": 2.82
+  },
+  "step.concrete": {
+   "file": "sfx/step.concrete.mp3",
+   "cat": "sfx",
+   "vol": 0.4,
+   "pitch": [
+    0.93,
+    1.07
+   ],
+   "variants": [
+    [
+     0.05,
+     0.2306
+    ],
+    [
+     0.3806,
+     0.5827
+    ],
+    [
+     0.7327,
+     1.0159
+    ]
+   ],
+   "lead": 0.05,
+   "d3": false,
+   "voices": 2,
+   "cool": 60,
+   "pre": true,
+   "dur": 1.17
+  },
+  "step.metal": {
+   "file": "sfx/step.metal.mp3",
+   "cat": "sfx",
+   "vol": 0.369,
+   "pitch": [
+    0.93,
+    1.07
+   ],
+   "variants": [
+    [
+     0.05,
+     0.3615
+    ],
+    [
+     0.5115,
+     0.9915
+    ],
+    [
+     1.1415,
+     1.4716
+    ]
+   ],
+   "lead": 0.05,
+   "d3": false,
+   "voices": 2,
+   "cool": 60,
+   "dur": 1.62
+  },
+  "step.wood": {
+   "file": "sfx/step.wood.mp3",
+   "cat": "sfx",
+   "vol": 0.4,
+   "pitch": [
+    0.93,
+    1.07
+   ],
+   "variants": [
+    [
+     0.05,
+     0.2605
+    ],
+    [
+     0.4105,
+     0.6161
+    ],
+    [
+     0.7661,
+     0.9517
+    ]
+   ],
+   "lead": 0.05,
+   "d3": false,
+   "voices": 2,
+   "cool": 60,
+   "dur": 1.1
+  },
+  "step.land": {
+   "file": "sfx/step.land.mp3",
+   "cat": "sfx",
+   "vol": 0.412,
+   "pitch": [
+    0.95,
+    1.05
+   ],
+   "variants": [
+    [
+     0.05,
+     0.85
+    ],
+    [
+     1,
+     1.5192
+    ]
+   ],
+   "lead": 0.05,
+   "d3": false,
+   "voices": 1,
+   "cool": 150,
+   "dur": 1.67
+  },
+  "amb.day": {
+   "file": "amb/amb.day.mp3",
+   "cat": "amb",
+   "vol": 0.5,
+   "loop": true,
+   "loopStart": 0.1,
+   "loopEnd": 18.9,
+   "d3": false,
+   "voices": 1,
+   "dur": 19
+  },
+  "amb.evening": {
+   "file": "amb/amb.evening.mp3",
+   "cat": "amb",
+   "vol": 0.5,
+   "loop": true,
+   "loopStart": 0.1,
+   "loopEnd": 18.9,
+   "d3": false,
+   "voices": 1,
+   "dur": 19
+  },
+  "amb.night": {
+   "file": "amb/amb.night.mp3",
+   "cat": "amb",
+   "vol": 0.5,
+   "loop": true,
+   "loopStart": 0.1,
+   "loopEnd": 18.9,
+   "d3": false,
+   "voices": 1,
+   "dur": 19
+  },
+  "amb.wind": {
+   "file": "amb/amb.wind.mp3",
+   "cat": "amb",
+   "vol": 0.4,
+   "loop": true,
+   "loopStart": 0.1,
+   "loopEnd": 14.9,
+   "d3": false,
+   "voices": 1,
+   "dur": 15
+  },
+  "amb.surf": {
+   "file": "amb/amb.surf.mp3",
+   "cat": "amb",
+   "vol": 0.45,
+   "loop": true,
+   "loopStart": 0.1,
+   "loopEnd": 14.9,
+   "d3": false,
+   "voices": 1,
+   "dur": 15
+  },
+  "amb.base": {
+   "file": "amb/amb.base.mp3",
+   "cat": "amb",
+   "vol": 0.45,
+   "loop": true,
+   "loopStart": 0.1,
+   "loopEnd": 18.9,
+   "d3": false,
+   "voices": 1,
+   "dur": 19
+  },
+  "amb.generator": {
+   "file": "amb/amb.generator.mp3",
+   "cat": "amb",
+   "vol": 0.45,
+   "loop": true,
+   "loopStart": 0.1,
+   "loopEnd": 5.38,
+   "d3": true,
+   "ref": 3,
+   "max": 40,
+   "voices": 4,
+   "dur": 5.48
+  },
+  "amb.truck": {
+   "file": "amb/amb.truck.mp3",
+   "cat": "amb",
+   "vol": 0.55,
+   "loop": true,
+   "loopStart": 0.1,
+   "loopEnd": 5.38,
+   "d3": true,
+   "ref": 6,
+   "max": 120,
+   "voices": 3,
+   "dur": 5.48
+  },
+  "amb.heli": {
+   "file": "amb/amb.heli.mp3",
+   "cat": "amb",
+   "vol": 0.55,
+   "loop": true,
+   "loopStart": 0.1,
+   "loopEnd": 5.38,
+   "d3": true,
+   "ref": 15,
+   "max": 300,
+   "voices": 1,
+   "dur": 5.48
+  },
+  "amb.gust": {
+   "file": "amb/amb.gust.mp3",
+   "cat": "amb",
+   "vol": 0.4,
+   "pitch": [
+    0.92,
+    1.08
+   ],
+   "variants": [
+    [
+     0.05,
+     2.7649
+    ]
+   ],
+   "lead": 0.05,
+   "d3": false,
+   "voices": 2,
+   "cool": 2500,
+   "dur": 2.91
+  },
+  "bird.flock": {
+   "file": "amb/bird.flock.mp3",
+   "cat": "amb",
+   "vol": 0.55,
+   "pitch": [
+    0.94,
+    1.06
+   ],
+   "variants": [
+    [
+     0.05,
+     1.5049
+    ],
+    [
+     1.6549,
+     3.3433
+    ]
+   ],
+   "lead": 0.05,
+   "d3": true,
+   "ref": 6,
+   "max": 70,
+   "voices": 2,
+   "cool": 500,
+   "dur": 3.49
+  },
+  "bird.gull": {
+   "file": "amb/bird.gull.mp3",
+   "cat": "amb",
+   "vol": 0.352,
+   "pitch": [
+    0.92,
+    1.08
+   ],
+   "variants": [
+    [
+     0.05,
+     1.25
+    ],
+    [
+     1.4,
+     2.6
+    ],
+    [
+     2.75,
+     3.95
+    ]
+   ],
+   "lead": 0.05,
+   "d3": true,
+   "ref": 10,
+   "max": 120,
+   "voices": 2,
+   "cool": 1500,
+   "dur": 4.1
+  },
+  "bird.hawk": {
+   "file": "amb/bird.hawk.mp3",
+   "cat": "amb",
+   "vol": 0.4,
+   "pitch": [
+    0.95,
+    1.05
+   ],
+   "variants": [
+    [
+     0.05,
+     1.6803
+    ]
+   ],
+   "lead": 0.05,
+   "d3": false,
+   "voices": 1,
+   "cool": 8000,
+   "dur": 1.83
+  },
+  "pickup": {
+   "file": "ui/pickup.mp3",
+   "cat": "ui",
+   "vol": 0.55,
+   "pitch": [
+    0.98,
+    1.03
+   ],
+   "variants": [
+    [
+     0.05,
+     0.7053
+    ]
+   ],
+   "lead": 0.05,
+   "d3": false,
+   "voices": 2,
+   "cool": 80,
+   "pre": true,
+   "dur": 0.86
+  },
+  "crate.open": {
+   "file": "sfx/crate.open.mp3",
+   "cat": "sfx",
+   "vol": 0.573,
+   "variants": [
+    [
+     0.05,
+     1.0564
+    ]
+   ],
+   "lead": 0.05,
+   "d3": true,
+   "ref": 4,
+   "max": 40,
+   "voices": 1,
+   "cool": 400,
+   "dur": 1.21
+  },
+  "bat.flit": {
+   "file": "amb/bat.flit.mp3",
+   "cat": "amb",
+   "vol": 0.4,
+   "pitch": [
+    0.92,
+    1.1
+   ],
+   "variants": [
+    [
+     0.05,
+     0.9394
+    ],
+    [
+     1.0894,
+     2.4494
+    ]
+   ],
+   "lead": 0.05,
+   "d3": true,
+   "ref": 3,
+   "max": 30,
+   "voices": 2,
+   "cool": 1500,
+   "dur": 2.6
+  },
+  "door.cell": {
+   "file": "sfx/door.cell.mp3",
+   "cat": "sfx",
+   "vol": 0.668,
+   "variants": [
+    [
+     0.05,
+     1.901
+    ]
+   ],
+   "lead": 0.05,
+   "d3": true,
+   "ref": 4,
+   "max": 50,
+   "voices": 2,
+   "cool": 400,
+   "hear": 14,
+   "dur": 2.05
+  },
+  "pow.freed": {
+   "file": "music/pow.freed.mp3",
+   "cat": "music",
+   "vol": 0.374,
+   "variants": [
+    [
+     0.05,
+     2.45
+    ]
+   ],
+   "lead": 0.05,
+   "d3": false,
+   "voices": 1,
+   "cool": 2000,
+   "duck": [
+    0.4,
+    2400
+   ],
+   "dur": 2.6
+  },
+  "veh.pickup.idle": {
+   "file": "sfx/veh.pickup.idle.mp3",
+   "cat": "sfx",
+   "vol": 0.5,
+   "loop": true,
+   "loopStart": 0.1,
+   "loopEnd": 4.5,
+   "d3": true,
+   "ref": 4,
+   "max": 80,
+   "voices": 3,
+   "dur": 4.6
+  },
+  "veh.pickup.drive": {
+   "file": "sfx/veh.pickup.drive.mp3",
+   "cat": "sfx",
+   "vol": 0.6,
+   "loop": true,
+   "loopStart": 0.1,
+   "loopEnd": 4.5,
+   "d3": true,
+   "ref": 5,
+   "max": 120,
+   "voices": 3,
+   "dur": 4.6
+  },
+  "veh.truck.idle": {
+   "file": "sfx/veh.truck.idle.mp3",
+   "cat": "sfx",
+   "vol": 0.55,
+   "loop": true,
+   "loopStart": 0.1,
+   "loopEnd": 4.5,
+   "d3": true,
+   "ref": 5,
+   "max": 100,
+   "voices": 3,
+   "dur": 4.6
+  },
+  "veh.start": {
+   "file": "sfx/veh.start.mp3",
+   "cat": "sfx",
+   "vol": 0.425,
+   "variants": [
+    [
+     0.05,
+     2.1993
+    ]
+   ],
+   "lead": 0.05,
+   "d3": true,
+   "ref": 4,
+   "max": 80,
+   "voices": 2,
+   "cool": 500,
+   "dur": 2.35
+  },
+  "veh.rev": {
+   "file": "sfx/veh.rev.mp3",
+   "cat": "sfx",
+   "vol": 0.476,
+   "pitch": [
+    0.95,
+    1.05
+   ],
+   "variants": [
+    [
+     0.05,
+     1.3755
+    ],
+    [
+     1.5255,
+     2.8256
+    ]
+   ],
+   "lead": 0.05,
+   "d3": true,
+   "ref": 5,
+   "max": 120,
+   "voices": 2,
+   "cool": 300,
+   "dur": 2.98
+  },
+  "veh.skid": {
+   "file": "sfx/veh.skid.mp3",
+   "cat": "sfx",
+   "vol": 0.357,
+   "pitch": [
+    0.93,
+    1.07
+   ],
+   "variants": [
+    [
+     0.05,
+     1.5037
+    ],
+    [
+     1.6537,
+     3.1198
+    ]
+   ],
+   "lead": 0.05,
+   "d3": true,
+   "ref": 5,
+   "max": 90,
+   "voices": 2,
+   "cool": 300,
+   "dur": 3.27
+  },
+  "veh.door": {
+   "file": "sfx/veh.door.mp3",
+   "cat": "sfx",
+   "vol": 0.415,
+   "variants": [
+    [
+     0.05,
+     0.5347
+    ],
+    [
+     0.6847,
+     1.1152
+    ]
+   ],
+   "lead": 0.05,
+   "d3": true,
+   "ref": 3,
+   "max": 40,
+   "voices": 2,
+   "cool": 150,
+   "dur": 1.27
+  },
+  "veh.crash": {
+   "file": "sfx/veh.crash.mp3",
+   "cat": "sfx",
+   "vol": 0.575,
+   "variants": [
+    [
+     0.05,
+     1.81
+    ]
+   ],
+   "lead": 0.05,
+   "d3": true,
+   "ref": 6,
+   "max": 150,
+   "voices": 2,
+   "cool": 200,
+   "hear": 18,
+   "dur": 1.96
+  },
+  "collapse.small": {
+   "file": "sfx/collapse.small.mp3",
+   "cat": "sfx",
+   "vol": 0.691,
+   "pitch": [
+    0.94,
+    1.06
+   ],
+   "variants": [
+    [
+     0.05,
+     1.7817
+    ],
+    [
+     1.9317,
+     3.8216
+    ]
+   ],
+   "lead": 0.05,
+   "d3": true,
+   "ref": 10,
+   "max": 200,
+   "voices": 2,
+   "cool": 400,
+   "dur": 3.97
+  },
+  "collapse.large": {
+   "file": "sfx/collapse.large.mp3",
+   "cat": "sfx",
+   "vol": 0.684,
+   "variants": [
+    [
+     0.05,
+     5.2234
+    ]
+   ],
+   "lead": 0.05,
+   "d3": true,
+   "ref": 30,
+   "max": 600,
+   "voices": 1,
+   "cool": 2500,
+   "duck": [
+    0.45,
+    4000
+   ],
+   "dur": 5.37
+  },
+  "roof.smash": {
+   "file": "sfx/roof.smash.mp3",
+   "cat": "sfx",
+   "vol": 0.529,
+   "pitch": [
+    0.94,
+    1.06
+   ],
+   "variants": [
+    [
+     0.05,
+     1.65
+    ],
+    [
+     1.8,
+     2.9012
+    ]
+   ],
+   "lead": 0.05,
+   "d3": true,
+   "ref": 8,
+   "max": 160,
+   "voices": 2,
+   "cool": 200,
+   "hear": 18,
+   "dur": 3.05
+  },
+  "fire.crackle": {
+   "file": "amb/fire.crackle.mp3",
+   "cat": "amb",
+   "vol": 0.5,
+   "loop": true,
+   "loopStart": 0.1,
+   "loopEnd": 5.38,
+   "d3": true,
+   "ref": 3,
+   "max": 35,
+   "voices": 4,
+   "dur": 5.48
+  },
+  "fuel.pickup": {
+   "file": "sfx/fuel.pickup.mp3",
+   "cat": "sfx",
+   "vol": 0.488,
+   "variants": [
+    [
+     0.05,
+     1.25
+    ]
+   ],
+   "lead": 0.05,
+   "d3": false,
+   "voices": 1,
+   "cool": 300,
+   "dur": 1.4
+  },
+  "fuel.refuel": {
+   "file": "sfx/fuel.refuel.mp3",
+   "cat": "sfx",
+   "vol": 0.477,
+   "variants": [
+    [
+     0.05,
+     2.7172
+    ]
+   ],
+   "lead": 0.05,
+   "d3": false,
+   "voices": 1,
+   "cool": 1000,
+   "dur": 2.87
+  },
+  "craft.bandage": {
+   "file": "ui/craft.bandage.mp3",
+   "cat": "ui",
+   "vol": 0.544,
+   "variants": [
+    [
+     0.05,
+     1.0337
+    ]
+   ],
+   "lead": 0.05,
+   "d3": false,
+   "voices": 1,
+   "cool": 400,
+   "dur": 1.18
+  },
+  "craft.medkit": {
+   "file": "ui/craft.medkit.mp3",
+   "cat": "ui",
+   "vol": 0.507,
+   "variants": [
+    [
+     0.05,
+     1.7446
+    ]
+   ],
+   "lead": 0.05,
+   "d3": false,
+   "voices": 1,
+   "cool": 400,
+   "dur": 1.89
+  },
+  "craft.ammo": {
+   "file": "ui/craft.ammo.mp3",
+   "cat": "ui",
+   "vol": 0.389,
+   "variants": [
+    [
+     0.05,
+     1.81
+    ]
+   ],
+   "lead": 0.05,
+   "d3": false,
+   "voices": 1,
+   "cool": 400,
+   "dur": 1.96
+  },
+  "titan.fuelLow": {
+   "file": "ui/titan.fuelLow.mp3",
+   "cat": "ui",
+   "vol": 0.184,
+   "variants": [
+    [
+     0.05,
+     1.65
+    ]
+   ],
+   "lead": 0.05,
+   "d3": false,
+   "voices": 1,
+   "cool": 6000,
+   "dur": 1.8
+  },
+  "titan.powerDown": {
+   "file": "sfx/titan.powerDown.mp3",
+   "cat": "sfx",
+   "vol": 0.393,
+   "variants": [
+    [
+     0.05,
+     3.1312
+    ]
+   ],
+   "lead": 0.05,
+   "d3": true,
+   "ref": 12,
+   "max": 200,
+   "voices": 1,
+   "cool": 3000,
+   "dur": 3.28
+  },
+  "objective.stamp": {
+   "file": "ui/objective.stamp.mp3",
+   "cat": "ui",
+   "vol": 0.676,
+   "variants": [
+    [
+     0.05,
+     0.7302
+    ]
+   ],
+   "lead": 0.05,
+   "d3": false,
+   "voices": 1,
+   "cool": 800,
+   "dur": 0.88
+  },
+  "map.tick": {
+   "file": "ui/map.tick.mp3",
+   "cat": "ui",
+   "vol": 0.3,
+   "pitch": [
+    0.95,
+    1.08
+   ],
+   "variants": [
+    [
+     0.05,
+     0.4732
+    ],
+    [
+     0.6232,
+     1.1032
+    ]
+   ],
+   "lead": 0.05,
+   "d3": false,
+   "voices": 2,
+   "cool": 45,
+   "dur": 1.25
+  },
+  "lock.cycle": {
+   "file": "ui/lock.cycle.mp3",
+   "cat": "ui",
+   "vol": 0.4,
+   "pitch": [
+    0.98,
+    1.03
+   ],
+   "variants": [
+    [
+     0.05,
+     0.53
+    ],
+    [
+     0.68,
+     1.16
+    ]
+   ],
+   "lead": 0.05,
+   "d3": false,
+   "voices": 1,
+   "cool": 80,
+   "dur": 1.31
+  },
+  "squad.order": {
+   "alias": "radio.open"
+  },
+  "music.menu": {
+   "file": "music/music.menu.mp3",
+   "cat": "music",
+   "vol": 0.6,
+   "stream": true,
+   "xfade": 2.5,
+   "d3": false,
+   "dur": 70.37
+  },
+  "music.base": {
+   "file": "music/music.base.mp3",
+   "cat": "music",
+   "vol": 0.45,
+   "stream": true,
+   "xfade": 2.5,
+   "d3": false,
+   "dur": 60.05
+  },
+  "music.stealth": {
+   "file": "music/music.stealth.mp3",
+   "cat": "music",
+   "vol": 0.4,
+   "stream": true,
+   "xfade": 2.5,
+   "d3": false,
+   "dur": 60.06
+  },
+  "music.combat": {
+   "file": "music/music.combat.mp3",
+   "cat": "music",
+   "vol": 0.5,
+   "stream": true,
+   "xfade": 2,
+   "d3": false,
+   "dur": 49.84
+  },
+  "stinger.success": {
+   "file": "music/stinger.success.mp3",
+   "cat": "music",
+   "vol": 0.75,
+   "d3": false,
+   "dur": 10.05
+  },
+  "stinger.fail": {
+   "file": "music/stinger.fail.mp3",
+   "cat": "music",
+   "vol": 0.65,
+   "d3": false,
+   "dur": 7.57
+  },
+  "amb.i2.day": {
+   "file": "i2/amb/amb.i2.day.mp3",
+   "cat": "amb",
+   "vol": 0.5,
+   "loop": true,
+   "loopStart": 0.1,
+   "loopEnd": 18.9,
+   "d3": false,
+   "voices": 1,
+   "pack": "i2",
+   "dur": 19
+  },
+  "amb.i2.evening": {
+   "file": "i2/amb/amb.i2.evening.mp3",
+   "cat": "amb",
+   "vol": 0.5,
+   "loop": true,
+   "loopStart": 0.1,
+   "loopEnd": 18.9,
+   "d3": false,
+   "voices": 1,
+   "pack": "i2",
+   "dur": 19
+  },
+  "amb.i2.night": {
+   "file": "i2/amb/amb.i2.night.mp3",
+   "cat": "amb",
+   "vol": 0.5,
+   "loop": true,
+   "loopStart": 0.1,
+   "loopEnd": 18.9,
+   "d3": false,
+   "voices": 1,
+   "pack": "i2",
+   "dur": 19
+  },
+  "i2.ice.creak": {
+   "file": "i2/amb/i2.ice.creak.mp3",
+   "cat": "amb",
+   "vol": 0.6,
+   "pitch": [
+    0.94,
+    1.06
+   ],
+   "variants": [
+    [
+     0.05,
+     2.5151
+    ],
+    [
+     2.6651,
+     4.6286
+    ]
+   ],
+   "lead": 0.05,
+   "d3": true,
+   "ref": 20,
+   "max": 300,
+   "voices": 2,
+   "cool": 1500,
+   "pack": "i2",
+   "dur": 4.78
+  },
+  "i2.blizzard": {
+   "file": "i2/amb/i2.blizzard.mp3",
+   "cat": "amb",
+   "vol": 0.55,
+   "loop": true,
+   "loopStart": 0.1,
+   "loopEnd": 10.9,
+   "d3": false,
+   "voices": 1,
+   "pack": "i2",
+   "dur": 11
+  },
+  "music.i2.stealth": {
+   "file": "i2/music/music.i2.stealth.mp3",
+   "cat": "music",
+   "vol": 0.4,
+   "stream": true,
+   "xfade": 2.5,
+   "d3": false,
+   "pack": "i2",
+   "dur": 44.89
+  },
+  "music.i2.combat": {
+   "file": "i2/music/music.i2.combat.mp3",
+   "cat": "music",
+   "vol": 0.5,
+   "stream": true,
+   "xfade": 2,
+   "d3": false,
+   "pack": "i2",
+   "dur": 43.29
+  },
+  "amb.i3.day": {
+   "file": "i3/amb/amb.i3.day.mp3",
+   "cat": "amb",
+   "vol": 0.5,
+   "loop": true,
+   "loopStart": 0.1,
+   "loopEnd": 18.9,
+   "d3": false,
+   "voices": 1,
+   "pack": "i3",
+   "dur": 19
+  },
+  "amb.i3.evening": {
+   "file": "i3/amb/amb.i3.evening.mp3",
+   "cat": "amb",
+   "vol": 0.5,
+   "loop": true,
+   "loopStart": 0.1,
+   "loopEnd": 18.9,
+   "d3": false,
+   "voices": 1,
+   "pack": "i3",
+   "dur": 19
+  },
+  "amb.i3.night": {
+   "file": "i3/amb/amb.i3.night.mp3",
+   "cat": "amb",
+   "vol": 0.5,
+   "loop": true,
+   "loopStart": 0.1,
+   "loopEnd": 18.9,
+   "d3": false,
+   "voices": 1,
+   "pack": "i3",
+   "dur": 19
+  },
+  "i3.rain.squall": {
+   "file": "i3/amb/i3.rain.squall.mp3",
+   "cat": "amb",
+   "vol": 0.55,
+   "loop": true,
+   "loopStart": 0.1,
+   "loopEnd": 10.9,
+   "d3": false,
+   "voices": 1,
+   "pack": "i3",
+   "dur": 11
+  },
+  "i3.thunder": {
+   "file": "i3/amb/i3.thunder.mp3",
+   "cat": "amb",
+   "vol": 0.334,
+   "pitch": [
+    0.94,
+    1.06
+   ],
+   "variants": [
+    [
+     0.05,
+     3.8785
+    ]
+   ],
+   "lead": 0.05,
+   "d3": false,
+   "voices": 2,
+   "cool": 1500,
+   "pack": "i3",
+   "dur": 4.03
+  },
+  "i3.monkey.alarm": {
+   "file": "i3/amb/i3.monkey.alarm.mp3",
+   "cat": "amb",
+   "vol": 0.58,
+   "pitch": [
+    0.94,
+    1.06
+   ],
+   "variants": [
+    [
+     0.05,
+     2.0962
+    ],
+    [
+     2.2462,
+     3.9407
+    ]
+   ],
+   "lead": 0.05,
+   "d3": true,
+   "ref": 10,
+   "max": 120,
+   "voices": 2,
+   "cool": 1500,
+   "pack": "i3",
+   "dur": 4.09
+  },
+  "music.i3.stealth": {
+   "file": "i3/music/music.i3.stealth.mp3",
+   "cat": "music",
+   "vol": 0.4,
+   "stream": true,
+   "xfade": 2.5,
+   "d3": false,
+   "pack": "i3",
+   "dur": 43.8
+  },
+  "music.i3.combat": {
+   "file": "i3/music/music.i3.combat.mp3",
+   "cat": "music",
+   "vol": 0.5,
+   "stream": true,
+   "xfade": 2,
+   "d3": false,
+   "pack": "i3",
+   "dur": 43.45
+  },
+  "amb.i4.day": {
+   "file": "i4/amb/amb.i4.day.mp3",
+   "cat": "amb",
+   "vol": 0.5,
+   "loop": true,
+   "loopStart": 0.1,
+   "loopEnd": 18.9,
+   "d3": false,
+   "voices": 1,
+   "pack": "i4",
+   "dur": 19
+  },
+  "amb.i4.evening": {
+   "file": "i4/amb/amb.i4.evening.mp3",
+   "cat": "amb",
+   "vol": 0.5,
+   "loop": true,
+   "loopStart": 0.1,
+   "loopEnd": 18.9,
+   "d3": false,
+   "voices": 1,
+   "pack": "i4",
+   "dur": 19
+  },
+  "amb.i4.night": {
+   "file": "i4/amb/amb.i4.night.mp3",
+   "cat": "amb",
+   "vol": 0.5,
+   "loop": true,
+   "loopStart": 0.1,
+   "loopEnd": 18.9,
+   "d3": false,
+   "voices": 1,
+   "pack": "i4",
+   "dur": 19
+  },
+  "i4.sandstorm": {
+   "file": "i4/amb/i4.sandstorm.mp3",
+   "cat": "amb",
+   "vol": 0.55,
+   "loop": true,
+   "loopStart": 0.1,
+   "loopEnd": 10.9,
+   "d3": false,
+   "voices": 1,
+   "pack": "i4",
+   "dur": 11
+  },
+  "i4.tumble": {
+   "file": "i4/amb/i4.tumble.mp3",
+   "cat": "amb",
+   "vol": 0.6,
+   "pitch": [
+    0.94,
+    1.06
+   ],
+   "variants": [
+    [
+     0.05,
+     1.9545
+    ]
+   ],
+   "lead": 0.05,
+   "d3": true,
+   "ref": 5,
+   "max": 60,
+   "voices": 2,
+   "cool": 1500,
+   "pack": "i4",
+   "dur": 2.1
+  },
+  "music.i4.stealth": {
+   "file": "i4/music/music.i4.stealth.mp3",
+   "cat": "music",
+   "vol": 0.4,
+   "stream": true,
+   "xfade": 2.5,
+   "d3": false,
+   "pack": "i4",
+   "dur": 45.01
+  },
+  "music.i4.combat": {
+   "file": "i4/music/music.i4.combat.mp3",
+   "cat": "music",
+   "vol": 0.5,
+   "stream": true,
+   "xfade": 2,
+   "d3": false,
+   "pack": "i4",
+   "dur": 45.03
+  },
+  "amb.i5.day": {
+   "file": "i5/amb/amb.i5.day.mp3",
+   "cat": "amb",
+   "vol": 0.5,
+   "loop": true,
+   "loopStart": 0.1,
+   "loopEnd": 18.9,
+   "d3": false,
+   "voices": 1,
+   "pack": "i5",
+   "dur": 19
+  },
+  "amb.i5.evening": {
+   "file": "i5/amb/amb.i5.evening.mp3",
+   "cat": "amb",
+   "vol": 0.5,
+   "loop": true,
+   "loopStart": 0.1,
+   "loopEnd": 18.9,
+   "d3": false,
+   "voices": 1,
+   "pack": "i5",
+   "dur": 19
+  },
+  "amb.i5.night": {
+   "file": "i5/amb/amb.i5.night.mp3",
+   "cat": "amb",
+   "vol": 0.5,
+   "loop": true,
+   "loopStart": 0.1,
+   "loopEnd": 18.9,
+   "d3": false,
+   "voices": 1,
+   "pack": "i5",
+   "dur": 19
+  },
+  "i5.vent.erupt": {
+   "file": "i5/amb/i5.vent.erupt.mp3",
+   "cat": "amb",
+   "vol": 0.383,
+   "pitch": [
+    0.94,
+    1.06
+   ],
+   "variants": [
+    [
+     0.05,
+     3.1016
+    ],
+    [
+     3.2516,
+     6.3353
+    ]
+   ],
+   "lead": 0.05,
+   "d3": true,
+   "ref": 15,
+   "max": 300,
+   "voices": 2,
+   "cool": 1500,
+   "pack": "i5",
+   "dur": 6.49
+  },
+  "i5.lava": {
+   "file": "i5/amb/i5.lava.mp3",
+   "cat": "amb",
+   "vol": 0.5,
+   "loop": true,
+   "loopStart": 0.1,
+   "loopEnd": 7.14,
+   "d3": true,
+   "ref": 4,
+   "max": 50,
+   "voices": 4,
+   "pack": "i5",
+   "dur": 7.24
+  },
+  "i5.quake": {
+   "file": "i5/amb/i5.quake.mp3",
+   "cat": "amb",
+   "vol": 0.341,
+   "pitch": [
+    0.94,
+    1.06
+   ],
+   "variants": [
+    [
+     0.05,
+     2.5821
+    ]
+   ],
+   "lead": 0.05,
+   "d3": false,
+   "voices": 2,
+   "cool": 1500,
+   "pack": "i5",
+   "dur": 2.73
+  },
+  "music.i5.stealth": {
+   "file": "i5/music/music.i5.stealth.mp3",
+   "cat": "music",
+   "vol": 0.4,
+   "stream": true,
+   "xfade": 2.5,
+   "d3": false,
+   "pack": "i5",
+   "dur": 45.01
+  },
+  "music.i5.combat": {
+   "file": "i5/music/music.i5.combat.mp3",
+   "cat": "music",
+   "vol": 0.5,
+   "stream": true,
+   "xfade": 2,
+   "d3": false,
+   "pack": "i5",
+   "dur": 44.2
+  },
+  "vo.THORNE.lines.0": {
+   "file": "voice/vo-thorne.mp3",
+   "cat": "voice",
+   "vol": 0.579,
+   "variants": [
+    [
+     0.05,
+     3.0738
+    ]
+   ],
+   "lead": 0.05,
+   "d3": false,
+   "voices": 1,
+   "duck": [
+    0.3,
+    0
+   ],
+   "pre": true,
+   "text": "If you are hearing this, the raid went the way I thought it would.",
+   "who": "thorne",
+   "dur": 3.22
+  },
+  "vo.THORNE.lines.1": {
+   "file": "voice/vo-thorne.mp3",
+   "cat": "voice",
+   "vol": 0.763,
+   "variants": [
+    [
+     3.2738,
+     8.5577
+    ]
+   ],
+   "lead": 0.05,
+   "d3": false,
+   "voices": 1,
+   "duck": [
+    0.3,
+    0
+   ],
+   "pre": true,
+   "text": "My name is Isaac Thorne. I built the Hawk's Nest so that somebody would go where nobody else will.",
+   "who": "thorne",
+   "dur": 5.48
+  },
+  "vo.THORNE.lines.2": {
+   "file": "voice/vo-thorne.mp3",
+   "cat": "voice",
+   "vol": 0.657,
+   "variants": [
+    [
+     8.7577,
+     13.8765
+    ]
+   ],
+   "lead": 0.05,
+   "d3": false,
+   "voices": 1,
+   "duck": [
+    0.3,
+    0
+   ],
+   "pre": true,
+   "text": "The Ashen Hand have taken the best thing I ever made. They will use it the way they use everything.",
+   "who": "thorne",
+   "dur": 5.32
+  },
+  "vo.THORNE.lines.3": {
+   "file": "voice/vo-thorne.mp3",
+   "cat": "voice",
+   "vol": 0.673,
+   "variants": [
+    [
+     14.0765,
+     17.4336
+    ]
+   ],
+   "lead": 0.05,
+   "d3": false,
+   "voices": 1,
+   "duck": [
+    0.3,
+    0
+   ],
+   "pre": true,
+   "text": "I can't stop them now. So I am leaving that to someone else.",
+   "who": "thorne",
+   "dur": 3.56
+  },
+  "vo.THORNE.lines.4": {
+   "file": "voice/vo-thorne.mp3",
+   "cat": "voice",
+   "vol": 0.729,
+   "variants": [
+    [
+     17.6336,
+     20.3634
+    ]
+   ],
+   "lead": 0.05,
+   "d3": false,
+   "voices": 1,
+   "duck": [
+    0.3,
+    0
+   ],
+   "pre": true,
+   "text": "I know you didn't ask for this. Neither did I.",
+   "who": "thorne",
+   "dur": 2.93
+  },
+  "vo.BRIEFING.0": {
+   "file": "voice/vo-briefing.mp3",
+   "cat": "voice",
+   "vol": 0.696,
+   "variants": [
+    [
+     0.05,
+     5.0932
+    ]
+   ],
+   "lead": 0.05,
+   "d3": false,
+   "voices": 1,
+   "duck": [
+    0.3,
+    0
+   ],
+   "text": "So you're {name}. Thorne's will says you're in charge. I've read it four times.",
+   "named": true,
+   "who": "rook",
+   "dur": 5.24
+  },
+  "vo.BRIEFING.1": {
+   "file": "voice/vo-briefing.mp3",
+   "cat": "voice",
+   "vol": 0.837,
+   "variants": [
+    [
+     5.2932,
+     11.0351
+    ]
+   ],
+   "lead": 0.05,
+   "d3": false,
+   "voices": 1,
+   "duck": [
+    0.3,
+    0
+   ],
+   "text": "Across the strait is an Ashen Hand island. They start fires and sell the water.",
+   "who": "rook",
+   "dur": 5.94
+  },
+  "vo.BRIEFING.2": {
+   "file": "voice/vo-briefing.mp3",
+   "cat": "voice",
+   "vol": 0.566,
+   "variants": [
+    [
+     11.2351,
+     17.4315
+    ]
+   ],
+   "lead": 0.05,
+   "d3": false,
+   "voices": 1,
+   "duck": [
+    0.3,
+    0
+   ],
+   "text": "In their fortress is a TITAN with Thorne's last project inside it. A machine that thinks.",
+   "who": "rook",
+   "dur": 6.4
+  },
+  "vo.BRIEFING.3": {
+   "file": "voice/vo-briefing.mp3",
+   "cat": "voice",
+   "vol": 0.579,
+   "variants": [
+    [
+     17.6314,
+     22.8939
+    ]
+   ],
+   "lead": 0.05,
+   "d3": false,
+   "voices": 1,
+   "duck": [
+    0.3,
+    0
+   ],
+   "text": "We take it back. Then we take that island apart, one compound at a time.",
+   "who": "rook",
+   "dur": 5.46
+  },
+  "vo.BRIEFING.4": {
+   "file": "voice/vo-briefing.mp3",
+   "cat": "voice",
+   "vol": 0.613,
+   "variants": [
+    [
+     23.0939,
+     26.0882
+    ]
+   ],
+   "lead": 0.05,
+   "d3": false,
+   "voices": 1,
+   "duck": [
+    0.3,
+    0
+   ],
+   "text": "But first I see what you can do. Walk with me.",
+   "who": "rook",
+   "dur": 3.19
+  },
+  "vo.COURSE.stations.walk.rook": {
+   "file": "voice/vo-course.mp3",
+   "cat": "voice",
+   "vol": 0.827,
+   "variants": [
+    [
+     0.05,
+     4.7453
+    ]
+   ],
+   "lead": 0.05,
+   "d3": false,
+   "voices": 1,
+   "duck": [
+    0.3,
+    0
+   ],
+   "text": "Stick to move. Drag to look. Thorne could do both at once; so can you.",
+   "who": "rook",
+   "dur": 4.9
+  },
+  "vo.COURSE.stations.sneak.rook": {
+   "file": "voice/vo-course.mp3",
+   "cat": "voice",
+   "vol": 0.673,
+   "variants": [
+    [
+     4.9453,
+     9.3523
+    ]
+   ],
+   "lead": 0.05,
+   "d3": false,
+   "voices": 1,
+   "duck": [
+    0.3,
+    0
+   ],
+   "text": "That cone is what he sees. Stay out of it, or stay low in the grass.",
+   "who": "rook",
+   "dur": 4.61
+  },
+  "vo.COURSE.stations.sneak.fail": {
+   "file": "voice/vo-course.mp3",
+   "cat": "voice",
+   "vol": 0.827,
+   "variants": [
+    [
+     9.5523,
+     12.6962
+    ]
+   ],
+   "lead": 0.05,
+   "d3": false,
+   "voices": 1,
+   "duck": [
+    0.3,
+    0
+   ],
+   "text": "Seen. Out there, that starts a fight. Again.",
+   "who": "rook",
+   "dur": 3.34
+  },
+  "vo.COURSE.stations.hammer.rook": {
+   "file": "voice/vo-course.mp3",
+   "cat": "voice",
+   "vol": 0.559,
+   "variants": [
+    [
+     12.897,
+     16.9648
+    ]
+   ],
+   "lead": 0.05,
+   "d3": false,
+   "voices": 1,
+   "duck": [
+    0.3,
+    0
+   ],
+   "text": "The hammer opens anything. Doors, walls, arguments.",
+   "who": "rook",
+   "dur": 4.27
+  },
+  "vo.COURSE.stations.shoot.rook": {
+   "file": "voice/vo-course.mp3",
+   "cat": "voice",
+   "vol": 0.95,
+   "variants": [
+    [
+     17.1648,
+     20.725
+    ]
+   ],
+   "lead": 0.05,
+   "d3": false,
+   "voices": 1,
+   "duck": [
+    0.3,
+    0
+   ],
+   "text": "Tap to fire. Tap LOCK to stay on one target.",
+   "who": "rook",
+   "dur": 3.76
+  },
+  "vo.COURSE.stations.shoot.fail": {
+   "file": "voice/vo-course.mp3",
+   "cat": "voice",
+   "vol": 0.665,
+   "variants": [
+    [
+     20.925,
+     24.1417
+    ]
+   ],
+   "lead": 0.05,
+   "d3": false,
+   "voices": 1,
+   "duck": [
+    0.3,
+    0
+   ],
+   "text": "Too slow. He'd have called it in. Again.",
+   "who": "rook",
+   "dur": 3.42
+  },
+  "vo.COURSE.stations.throw.rook": {
+   "file": "voice/vo-course.mp3",
+   "cat": "voice",
+   "vol": 0.586,
+   "variants": [
+    [
+     24.3417,
+     28.7703
+    ]
+   ],
+   "lead": 0.05,
+   "d3": false,
+   "voices": 1,
+   "duck": [
+    0.3,
+    0
+   ],
+   "text": "Sprint when it's gone wrong. Grenade when it's gone very wrong.",
+   "who": "rook",
+   "dur": 4.63
+  },
+  "vo.COURSE.end": {
+   "file": "voice/vo-course.mp3",
+   "cat": "voice",
+   "vol": 0.547,
+   "variants": [
+    [
+     28.9703,
+     31.5882
+    ]
+   ],
+   "lead": 0.05,
+   "d3": false,
+   "voices": 1,
+   "duck": [
+    0.3,
+    0
+   ],
+   "text": "Good enough. Your contract is on my board.",
+   "who": "rook",
+   "dur": 2.82
+  },
+  "vo.COURSE.endReplay": {
+   "file": "voice/vo-course.mp3",
+   "cat": "voice",
+   "vol": 0.579,
+   "variants": [
+    [
+     31.7882,
+     33.1636
+    ]
+   ],
+   "lead": 0.05,
+   "d3": false,
+   "voices": 1,
+   "duck": [
+    0.3,
+    0
+   ],
+   "text": "Still sharp. Good.",
+   "who": "rook",
+   "dur": 1.58
+  },
+  "vo.KESTREL.boot.0": {
+   "file": "voice/vo-kestrel.mp3",
+   "cat": "voice",
+   "vol": 0.729,
+   "variants": [
+    [
+     0.05,
+     1.888
+    ]
+   ],
+   "lead": 0.05,
+   "d3": false,
+   "voices": 1,
+   "duck": [
+    0.3,
+    0
+   ],
+   "text": "Power restored. Pilot detected.",
+   "who": "kestrel",
+   "dur": 2.04
+  },
+  "vo.KESTREL.boot.1": {
+   "file": "voice/vo-kestrel.mp3",
+   "cat": "voice",
+   "vol": 0.95,
+   "variants": [
+    [
+     2.0886,
+     2.857
+    ]
+   ],
+   "lead": 0.05,
+   "d3": false,
+   "voices": 1,
+   "duck": [
+    0.3,
+    0
+   ],
+   "text": "Hello, {name}.",
+   "named": true,
+   "who": "kestrel",
+   "dur": 0.97
+  },
+  "vo.KESTREL.boot.2": {
+   "file": "voice/vo-kestrel.mp3",
+   "cat": "voice",
+   "vol": 0.847,
+   "variants": [
+    [
+     3.057,
+     4.0241
+    ]
+   ],
+   "lead": 0.05,
+   "d3": false,
+   "voices": 1,
+   "duck": [
+    0.3,
+    0
+   ],
+   "text": "…I don't know how I know that.",
+   "who": "kestrel",
+   "dur": 1.17
+  },
+  "vo.KESTREL.boot.3": {
+   "file": "voice/vo-kestrel.mp3",
+   "cat": "voice",
+   "vol": 0.95,
+   "variants": [
+    [
+     4.2241,
+     8.1704
+    ]
+   ],
+   "lead": 0.05,
+   "d3": false,
+   "voices": 1,
+   "duck": [
+    0.3,
+    0
+   ],
+   "text": "There are a number of people outside who would like us to stay. Shall we disappoint them?",
+   "who": "kestrel",
+   "dur": 4.15
+  },
+  "vo.KESTREL.lz": {
+   "file": "voice/vo-kestrel.mp3",
+   "cat": "voice",
+   "vol": 0.827,
+   "variants": [
+    [
+     8.3704,
+     12.242
+    ]
+   ],
+   "lead": 0.05,
+   "d3": false,
+   "voices": 1,
+   "duck": [
+    0.3,
+    0
+   ],
+   "text": "Isaac used to say the hard part is leaving. I believe this is the hard part.",
+   "who": "kestrel",
+   "dur": 4.07
+  },
+  "vo.OBJECTIVE.done.steal": {
+   "file": "voice/vo-objective.mp3",
+   "cat": "voice",
+   "vol": 0.642,
+   "variants": [
+    [
+     0.05,
+     2.3024
+    ]
+   ],
+   "lead": 0.05,
+   "d3": false,
+   "voices": 1,
+   "duck": [
+    0.3,
+    0
+   ],
+   "text": "That's Thorne's machine. Get it out of there.",
+   "who": "rookRadio",
+   "dur": 2.45
+  },
+  "vo.OBJECTIVE.done.mail": {
+   "file": "voice/vo-objective.mp3",
+   "cat": "voice",
+   "vol": 0.579,
+   "variants": [
+    [
+     2.5024,
+     4.7876
+    ]
+   ],
+   "lead": 0.05,
+   "d3": false,
+   "voices": 1,
+   "duck": [
+    0.3,
+    0
+   ],
+   "text": "Their orders, in our hands. Good.",
+   "who": "rookRadio",
+   "dur": 2.49
+  },
+  "vo.OBJECTIVE.done.cache": {
+   "file": "voice/vo-objective.mp3",
+   "cat": "voice",
+   "vol": 0.704,
+   "variants": [
+    [
+     4.9876,
+     7.09
+    ]
+   ],
+   "lead": 0.05,
+   "d3": false,
+   "voices": 1,
+   "duck": [
+    0.3,
+    0
+   ],
+   "text": "Petrov will be pleased. Keep moving.",
+   "who": "rookRadio",
+   "dur": 2.3
+  },
+  "vo.OBJECTIVE.done.schematic": {
+   "file": "voice/vo-objective.mp3",
+   "cat": "voice",
+   "vol": 0.642,
+   "variants": [
+    [
+     7.2901,
+     9.4387
+    ]
+   ],
+   "lead": 0.05,
+   "d3": false,
+   "voices": 1,
+   "duck": [
+    0.3,
+    0
+   ],
+   "text": "Sato owes you one. Don't drop it.",
+   "who": "rookRadio",
+   "dur": 2.35
+  },
+  "vo.OBJECTIVE.done.crates": {
+   "file": "voice/vo-objective.mp3",
+   "cat": "voice",
+   "vol": 0.746,
+   "variants": [
+    [
+     9.6387,
+     11.9429
+    ]
+   ],
+   "lead": 0.05,
+   "d3": false,
+   "voices": 1,
+   "duck": [
+    0.3,
+    0
+   ],
+   "text": "That's the shelves stocked. Nice work.",
+   "who": "rookRadio",
+   "dur": 2.5
+  },
+  "vo.OBJECTIVE.done.all": {
+   "file": "voice/vo-objective.mp3",
+   "cat": "voice",
+   "vol": 0.65,
+   "variants": [
+    [
+     12.1429,
+     15.1373
+    ]
+   ],
+   "lead": 0.05,
+   "d3": false,
+   "voices": 1,
+   "duck": [
+    0.3,
+    0
+   ],
+   "text": "That's the job. Call the dropship when you're ready.",
+   "who": "rookRadio",
+   "dur": 3.19
+  },
+  "vo.DEBRIEF.ghost": {
+   "file": "voice/vo-debrief.mp3",
+   "cat": "voice",
+   "vol": 0.547,
+   "variants": [
+    [
+     0.05,
+     2.7963
+    ]
+   ],
+   "lead": 0.05,
+   "d3": false,
+   "voices": 1,
+   "duck": [
+    0.3,
+    0
+   ],
+   "text": "They'll spend a week working out what happened. Good.",
+   "who": "rook",
+   "dur": 2.95
+  },
+  "vo.DEBRIEF.loud": {
+   "file": "voice/vo-debrief.mp3",
+   "cat": "voice",
+   "vol": 0.696,
+   "variants": [
+    [
+     2.9963,
+     5.7025
+    ]
+   ],
+   "lead": 0.05,
+   "d3": false,
+   "voices": 1,
+   "duck": [
+    0.3,
+    0
+   ],
+   "text": "Loud. But done. I'll take done.",
+   "who": "rook",
+   "dur": 2.91
+  },
+  "vo.DEBRIEF.nothing": {
+   "file": "voice/vo-debrief.mp3",
+   "cat": "voice",
+   "vol": 0.534,
+   "variants": [
+    [
+     5.9025,
+     8.5306
+    ]
+   ],
+   "lead": 0.05,
+   "d3": false,
+   "voices": 1,
+   "duck": [
+    0.3,
+    0
+   ],
+   "text": "You're back. That's the best I can say.",
+   "who": "rook",
+   "dur": 2.83
+  },
+  "vo.DEBRIEF.cleared": {
+   "file": "voice/vo-debrief.mp3",
+   "cat": "voice",
+   "vol": 0.866,
+   "variants": [
+    [
+     8.7306,
+     14.7191
+    ]
+   ],
+   "lead": 0.05,
+   "d3": false,
+   "voices": 1,
+   "duck": [
+    0.3,
+    0
+   ],
+   "text": "That's the last of them here. Thorne would have poured a drink. I'll just say: well done, {name}.",
+   "named": true,
+   "who": "rook",
+   "dur": 6.19
+  },
+  "vo.BONUS.shipment.line": {
+   "file": "voice/vo-bonus.mp3",
+   "cat": "voice",
+   "vol": 0.657,
+   "variants": [
+    [
+     0.05,
+     3.7897
+    ]
+   ],
+   "lead": 0.05,
+   "d3": false,
+   "voices": 1,
+   "duck": [
+    0.3,
+    0
+   ],
+   "text": "A supply truck just left the docks. I wouldn't mind owning it.",
+   "who": "rookRadio",
+   "dur": 3.94
+  },
+  "vo.BONUS.courier.line": {
+   "file": "voice/vo-bonus.mp3",
+   "cat": "voice",
+   "vol": 0.68,
+   "variants": [
+    [
+     3.9897,
+     8.9373
+    ]
+   ],
+   "lead": 0.05,
+   "d3": false,
+   "voices": 1,
+   "duck": [
+    0.3,
+    0
+   ],
+   "text": "An officer is carrying orders to the Fortress on foot. Alone, if you're quick.",
+   "who": "rookRadio",
+   "dur": 5.15
+  },
+  "vo.BONUS.expired": {
+   "file": "voice/vo-bonus.mp3",
+   "cat": "voice",
+   "vol": 0.772,
+   "variants": [
+    [
+     9.1373,
+     10.4684
+    ]
+   ],
+   "lead": 0.05,
+   "d3": false,
+   "voices": 1,
+   "duck": [
+    0.3,
+    0
+   ],
+   "text": "Never mind. Gone.",
+   "who": "rookRadio",
+   "dur": 1.53
+  },
+  "bark.suspicious.1": {
+   "file": "voice/bark-1.mp3",
+   "cat": "voice",
+   "vol": 0.764,
+   "pitch": [
+    0.97,
+    1.03
+   ],
+   "variants": [
+    [
+     0.05,
+     0.7101
+    ],
+    [
+     0.8601,
+     1.6046
+    ],
+    [
+     1.7546,
+     3.0352
+    ],
+    [
+     3.1852,
+     4.2711
+    ]
+   ],
+   "lead": 0.05,
+   "d3": true,
+   "ref": 4,
+   "max": 35,
+   "voices": 1,
+   "cool": 1200,
+   "lines": [
+    "Huh?",
+    "What was that?",
+    "Hello? Anyone there?",
+    "Did you hear something?"
+   ],
+   "who": "guard1",
+   "dur": 4.42
+  },
+  "bark.spotted.1": {
+   "file": "voice/bark-1.mp3",
+   "cat": "voice",
+   "vol": 0.747,
+   "pitch": [
+    0.97,
+    1.03
+   ],
+   "variants": [
+    [
+     4.4711,
+     5.2725
+    ],
+    [
+     5.4225,
+     6.6894
+    ],
+    [
+     6.8394,
+     7.5065
+    ],
+    [
+     7.6565,
+     9.4456
+    ]
+   ],
+   "lead": 0.05,
+   "d3": true,
+   "ref": 4,
+   "max": 60,
+   "voices": 1,
+   "cool": 1200,
+   "lines": [
+    "Hey! You!",
+    "Contact! Over there!",
+    "Intruder!",
+    "Got one! Right there!"
+   ],
+   "who": "guard1",
+   "dur": 5.17
+  },
+  "bark.search.1": {
+   "file": "voice/bark-1.mp3",
+   "cat": "voice",
+   "vol": 0.747,
+   "pitch": [
+    0.97,
+    1.03
+   ],
+   "variants": [
+    [
+     9.6456,
+     11.2206
+    ],
+    [
+     11.3706,
+     12.5533
+    ],
+    [
+     12.7033,
+     13.9815
+    ],
+    [
+     14.1315,
+     15.1475
+    ]
+   ],
+   "lead": 0.05,
+   "d3": true,
+   "ref": 4,
+   "max": 35,
+   "voices": 1,
+   "cool": 1200,
+   "lines": [
+    "Spread out. Check the corners.",
+    "He's around here somewhere.",
+    "Check behind the crates.",
+    "Keep your eyes open."
+   ],
+   "who": "guard1",
+   "dur": 5.7
+  },
+  "bark.giveup.1": {
+   "file": "voice/bark-1.mp3",
+   "cat": "voice",
+   "vol": 0.658,
+   "pitch": [
+    0.97,
+    1.03
+   ],
+   "variants": [
+    [
+     15.3475,
+     16.6063
+    ],
+    [
+     16.7563,
+     17.7914
+    ],
+    [
+     17.9414,
+     19.2746
+    ],
+    [
+     19.4246,
+     20.205
+    ]
+   ],
+   "lead": 0.05,
+   "d3": true,
+   "ref": 4,
+   "max": 35,
+   "voices": 1,
+   "cool": 1200,
+   "lines": [
+    "Must've been the wind.",
+    "Nothing. Back to it.",
+    "Jumpy tonight, that's all.",
+    "Forget it."
+   ],
+   "who": "guard1",
+   "dur": 5.06
+  },
+  "bark.runner.1": {
+   "file": "voice/bark-1.mp3",
+   "cat": "voice",
+   "vol": 0.721,
+   "pitch": [
+    0.97,
+    1.03
+   ],
+   "variants": [
+    [
+     20.405,
+     21.4174
+    ],
+    [
+     21.5674,
+     22.6172
+    ],
+    [
+     22.7672,
+     23.7517
+    ]
+   ],
+   "lead": 0.05,
+   "d3": true,
+   "ref": 4,
+   "max": 60,
+   "voices": 1,
+   "cool": 1200,
+   "lines": [
+    "Hitting the alarm!",
+    "Going for the panel!",
+    "Sound the alarm!"
+   ],
+   "who": "guard1",
+   "dur": 3.55
+  },
+  "bark.backup.1": {
+   "file": "voice/bark-1.mp3",
+   "cat": "voice",
+   "vol": 0.665,
+   "pitch": [
+    0.97,
+    1.03
+   ],
+   "variants": [
+    [
+     23.9517,
+     25.5094
+    ],
+    [
+     25.6594,
+     27.01
+    ],
+    [
+     27.16,
+     28.7508
+    ]
+   ],
+   "lead": 0.05,
+   "d3": true,
+   "ref": 4,
+   "max": 60,
+   "voices": 1,
+   "cool": 1200,
+   "lines": [
+    "Command, we need backup, now!",
+    "Requesting reinforcements!",
+    "Send everyone you've got!"
+   ],
+   "who": "guard1",
+   "dur": 5
+  },
+  "bark.suspicious.2": {
+   "file": "voice/bark-2.mp3",
+   "cat": "voice",
+   "vol": 0.764,
+   "pitch": [
+    0.97,
+    1.03
+   ],
+   "variants": [
+    [
+     0.05,
+     0.3916
+    ],
+    [
+     0.5416,
+     1.2594
+    ],
+    [
+     1.4094,
+     2.8443
+    ],
+    [
+     2.9943,
+     3.9422
+    ]
+   ],
+   "lead": 0.05,
+   "d3": true,
+   "ref": 4,
+   "max": 35,
+   "voices": 1,
+   "cool": 1200,
+   "lines": [
+    "Huh?",
+    "What was that?",
+    "Hello? Anyone there?",
+    "Did you hear something?"
+   ],
+   "who": "guard2",
+   "dur": 4.09
+  },
+  "bark.spotted.2": {
+   "file": "voice/bark-2.mp3",
+   "cat": "voice",
+   "vol": 0.705,
+   "pitch": [
+    0.97,
+    1.03
+   ],
+   "variants": [
+    [
+     4.1422,
+     5.1583
+    ],
+    [
+     5.3083,
+     6.761
+    ],
+    [
+     6.911,
+     7.7106
+    ],
+    [
+     7.8606,
+     9.1573
+    ]
+   ],
+   "lead": 0.05,
+   "d3": true,
+   "ref": 4,
+   "max": 60,
+   "voices": 1,
+   "cool": 1200,
+   "lines": [
+    "Hey! You!",
+    "Contact! Over there!",
+    "Intruder!",
+    "Got one! Right there!"
+   ],
+   "who": "guard2",
+   "dur": 5.22
+  },
+  "bark.search.2": {
+   "file": "voice/bark-2.mp3",
+   "cat": "voice",
+   "vol": 0.755,
+   "pitch": [
+    0.97,
+    1.03
+   ],
+   "variants": [
+    [
+     9.3573,
+     11.0816
+    ],
+    [
+     11.2316,
+     12.5807
+    ],
+    [
+     12.7307,
+     14.0724
+    ],
+    [
+     14.2224,
+     15.3631
+    ]
+   ],
+   "lead": 0.05,
+   "d3": true,
+   "ref": 4,
+   "max": 35,
+   "voices": 1,
+   "cool": 1200,
+   "lines": [
+    "Spread out. Check the corners.",
+    "He's around here somewhere.",
+    "Check behind the crates.",
+    "Keep your eyes open."
+   ],
+   "who": "guard2",
+   "dur": 6.21
+  },
+  "bark.giveup.2": {
+   "file": "voice/bark-2.mp3",
+   "cat": "voice",
+   "vol": 0.8,
+   "pitch": [
+    0.97,
+    1.03
+   ],
+   "variants": [
+    [
+     15.563,
+     16.6341
+    ],
+    [
+     16.7841,
+     18.0135
+    ],
+    [
+     18.1635,
+     19.4966
+    ],
+    [
+     19.6466,
+     20.2747
+    ]
+   ],
+   "lead": 0.05,
+   "d3": true,
+   "ref": 4,
+   "max": 35,
+   "voices": 1,
+   "cool": 1200,
+   "lines": [
+    "Must've been the wind.",
+    "Nothing. Back to it.",
+    "Jumpy tonight, that's all.",
+    "Forget it."
+   ],
+   "who": "guard2",
+   "dur": 4.91
+  },
+  "bark.runner.2": {
+   "file": "voice/bark-2.mp3",
+   "cat": "voice",
+   "vol": 0.73,
+   "pitch": [
+    0.97,
+    1.03
+   ],
+   "variants": [
+    [
+     20.4751,
+     21.4923
+    ],
+    [
+     21.6423,
+     22.7964
+    ],
+    [
+     22.9464,
+     23.8844
+    ]
+   ],
+   "lead": 0.05,
+   "d3": true,
+   "ref": 4,
+   "max": 60,
+   "voices": 1,
+   "cool": 1200,
+   "lines": [
+    "Hitting the alarm!",
+    "Going for the panel!",
+    "Sound the alarm!"
+   ],
+   "who": "guard2",
+   "dur": 3.61
+  },
+  "bark.backup.2": {
+   "file": "voice/bark-2.mp3",
+   "cat": "voice",
+   "vol": 0.697,
+   "pitch": [
+    0.97,
+    1.03
+   ],
+   "variants": [
+    [
+     24.0844,
+     26.0577
+    ],
+    [
+     26.2077,
+     27.8287
+    ],
+    [
+     27.9787,
+     29.4235
+    ]
+   ],
+   "lead": 0.05,
+   "d3": true,
+   "ref": 4,
+   "max": 60,
+   "voices": 1,
+   "cool": 1200,
+   "lines": [
+    "Command, we need backup, now!",
+    "Requesting reinforcements!",
+    "Send everyone you've got!"
+   ],
+   "who": "guard2",
+   "dur": 5.54
+  },
+  "bark.suspicious.3": {
+   "file": "voice/bark-3.mp3",
+   "cat": "voice",
+   "vol": 0.791,
+   "pitch": [
+    0.97,
+    1.03
+   ],
+   "variants": [
+    [
+     0.05,
+     0.3774
+    ],
+    [
+     0.5274,
+     1.1903
+    ],
+    [
+     1.3403,
+     2.5359
+    ],
+    [
+     2.6859,
+     3.6257
+    ]
+   ],
+   "lead": 0.05,
+   "d3": true,
+   "ref": 4,
+   "max": 35,
+   "voices": 1,
+   "cool": 1200,
+   "lines": [
+    "Huh?",
+    "What was that?",
+    "Hello? Anyone there?",
+    "Did you hear something?"
+   ],
+   "who": "guard3",
+   "dur": 3.78
+  },
+  "bark.spotted.3": {
+   "file": "voice/bark-3.mp3",
+   "cat": "voice",
+   "vol": 0.8,
+   "pitch": [
+    0.97,
+    1.03
+   ],
+   "variants": [
+    [
+     3.8257,
+     4.4681
+    ],
+    [
+     4.6181,
+     5.9427
+    ],
+    [
+     6.0927,
+     6.7957
+    ],
+    [
+     6.9457,
+     8.0591
+    ]
+   ],
+   "lead": 0.05,
+   "d3": true,
+   "ref": 4,
+   "max": 60,
+   "voices": 1,
+   "cool": 1200,
+   "lines": [
+    "Hey! You!",
+    "Contact! Over there!",
+    "Intruder!",
+    "Got one! Right there!"
+   ],
+   "who": "guard3",
+   "dur": 4.43
+  },
+  "bark.search.3": {
+   "file": "voice/bark-3.mp3",
+   "cat": "voice",
+   "vol": 0.73,
+   "pitch": [
+    0.97,
+    1.03
+   ],
+   "variants": [
+    [
+     8.2591,
+     9.875
+    ],
+    [
+     10.025,
+     11.2869
+    ],
+    [
+     11.4369,
+     12.542
+    ],
+    [
+     12.692,
+     13.7768
+    ]
+   ],
+   "lead": 0.05,
+   "d3": true,
+   "ref": 4,
+   "max": 35,
+   "voices": 1,
+   "cool": 1200,
+   "lines": [
+    "Spread out. Check the corners.",
+    "He's around here somewhere.",
+    "Check behind the crates.",
+    "Keep your eyes open."
+   ],
+   "who": "guard3",
+   "dur": 5.72
+  },
+  "bark.giveup.3": {
+   "file": "voice/bark-3.mp3",
+   "cat": "voice",
+   "vol": 0.791,
+   "pitch": [
+    0.97,
+    1.03
+   ],
+   "variants": [
+    [
+     13.9768,
+     15.0844
+    ],
+    [
+     15.2344,
+     16.3072
+    ],
+    [
+     16.4572,
+     17.7445
+    ],
+    [
+     17.8945,
+     18.5145
+    ]
+   ],
+   "lead": 0.05,
+   "d3": true,
+   "ref": 4,
+   "max": 35,
+   "voices": 1,
+   "cool": 1200,
+   "lines": [
+    "Must've been the wind.",
+    "Nothing. Back to it.",
+    "Jumpy tonight, that's all.",
+    "Forget it."
+   ],
+   "who": "guard3",
+   "dur": 4.74
+  },
+  "bark.runner.3": {
+   "file": "voice/bark-3.mp3",
+   "cat": "voice",
+   "vol": 0.764,
+   "pitch": [
+    0.97,
+    1.03
+   ],
+   "variants": [
+    [
+     18.7144,
+     19.7355
+    ],
+    [
+     19.8855,
+     21.0005
+    ],
+    [
+     21.1505,
+     22.0389
+    ]
+   ],
+   "lead": 0.05,
+   "d3": true,
+   "ref": 4,
+   "max": 60,
+   "voices": 1,
+   "cool": 1200,
+   "lines": [
+    "Hitting the alarm!",
+    "Going for the panel!",
+    "Sound the alarm!"
+   ],
+   "who": "guard3",
+   "dur": 3.52
+  },
+  "bark.backup.3": {
+   "file": "voice/bark-3.mp3",
+   "cat": "voice",
+   "vol": 0.755,
+   "pitch": [
+    0.97,
+    1.03
+   ],
+   "variants": [
+    [
+     22.239,
+     23.8752
+    ],
+    [
+     24.0252,
+     25.416
+    ],
+    [
+     25.566,
+     26.852
+    ]
+   ],
+   "lead": 0.05,
+   "d3": true,
+   "ref": 4,
+   "max": 60,
+   "voices": 1,
+   "cool": 1200,
+   "lines": [
+    "Command, we need backup, now!",
+    "Requesting reinforcements!",
+    "Send everyone you've got!"
+   ],
+   "who": "guard3",
+   "dur": 4.81
+  },
+  "squad.ack.1": {
+   "file": "voice/squad-1.mp3",
+   "cat": "voice",
+   "vol": 0.49,
+   "variants": [
+    [
+     0.05,
+     0.5598
+    ],
+    [
+     0.7098,
+     1.1082
+    ],
+    [
+     1.2582,
+     1.7574
+    ]
+   ],
+   "lead": 0.05,
+   "d3": false,
+   "voices": 1,
+   "cool": 800,
+   "lines": [
+    "Copy that.",
+    "On it.",
+    "Moving."
+   ],
+   "who": "squad1",
+   "dur": 1.91
+  },
+  "squad.follow.1": {
+   "file": "voice/squad-1.mp3",
+   "cat": "voice",
+   "vol": 0.501,
+   "variants": [
+    [
+     1.958,
+     2.8339
+    ],
+    [
+     2.9839,
+     3.7347
+    ],
+    [
+     3.8847,
+     4.572
+    ]
+   ],
+   "lead": 0.05,
+   "d3": false,
+   "voices": 1,
+   "cool": 800,
+   "lines": [
+    "Right behind you.",
+    "On your six.",
+    "With you, boss."
+   ],
+   "who": "squad1",
+   "dur": 2.81
+  },
+  "squad.hold.1": {
+   "file": "voice/squad-1.mp3",
+   "cat": "voice",
+   "vol": 0.427,
+   "variants": [
+    [
+     4.772,
+     5.3672
+    ],
+    [
+     5.5172,
+     6.0539
+    ],
+    [
+     6.2039,
+     6.8285
+    ]
+   ],
+   "lead": 0.05,
+   "d3": false,
+   "voices": 1,
+   "cool": 800,
+   "lines": [
+    "Holding here.",
+    "We'll hold.",
+    "Staying put."
+   ],
+   "who": "squad1",
+   "dur": 2.26
+  },
+  "squad.attack.1": {
+   "file": "voice/squad-1.mp3",
+   "cat": "voice",
+   "vol": 0.484,
+   "variants": [
+    [
+     7.0285,
+     7.6798
+    ],
+    [
+     7.8298,
+     8.5875
+    ],
+    [
+     8.7375,
+     9.549
+    ]
+   ],
+   "lead": 0.05,
+   "d3": false,
+   "voices": 1,
+   "cool": 800,
+   "lines": [
+    "Engaging!",
+    "Going loud!",
+    "Taking the shot!"
+   ],
+   "who": "squad1",
+   "dur": 2.72
+  },
+  "squad.ack.2": {
+   "file": "voice/squad-2.mp3",
+   "cat": "voice",
+   "vol": 0.55,
+   "variants": [
+    [
+     0.05,
+     0.6031
+    ],
+    [
+     0.7531,
+     1.1949
+    ],
+    [
+     1.3449,
+     1.9365
+    ]
+   ],
+   "lead": 0.05,
+   "d3": false,
+   "voices": 1,
+   "cool": 800,
+   "lines": [
+    "Copy that.",
+    "On it.",
+    "Moving."
+   ],
+   "who": "squad2",
+   "dur": 2.09
+  },
+  "squad.follow.2": {
+   "file": "voice/squad-2.mp3",
+   "cat": "voice",
+   "vol": 0.537,
+   "variants": [
+    [
+     2.1365,
+     2.9257
+    ],
+    [
+     3.0757,
+     3.8269
+    ],
+    [
+     3.9769,
+     4.8298
+    ]
+   ],
+   "lead": 0.05,
+   "d3": false,
+   "voices": 1,
+   "cool": 800,
+   "lines": [
+    "Right behind you.",
+    "On your six.",
+    "With you, boss."
+   ],
+   "who": "squad2",
+   "dur": 2.89
+  },
+  "squad.hold.2": {
+   "file": "voice/squad-2.mp3",
+   "cat": "voice",
+   "vol": 0.562,
+   "variants": [
+    [
+     5.0298,
+     5.6566
+    ],
+    [
+     5.8066,
+     6.4667
+    ],
+    [
+     6.6167,
+     7.2905
+    ]
+   ],
+   "lead": 0.05,
+   "d3": false,
+   "voices": 1,
+   "cool": 800,
+   "lines": [
+    "Holding here.",
+    "We'll hold.",
+    "Staying put."
+   ],
+   "who": "squad2",
+   "dur": 2.46
+  },
+  "squad.attack.2": {
+   "file": "voice/squad-2.mp3",
+   "cat": "voice",
+   "vol": 0.55,
+   "variants": [
+    [
+     7.4905,
+     8.3039
+    ],
+    [
+     8.4539,
+     9.1393
+    ],
+    [
+     9.2893,
+     10.0966
+    ]
+   ],
+   "lead": 0.05,
+   "d3": false,
+   "voices": 1,
+   "cool": 800,
+   "lines": [
+    "Engaging!",
+    "Going loud!",
+    "Taking the shot!"
+   ],
+   "who": "squad2",
+   "dur": 2.81
+  }
+ }
+}
